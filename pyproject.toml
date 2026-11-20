@@ -1,0 +1,12 @@
+[project]
+name = "llm-safety-fallback"
+version = "0.1.0"
+description = "Adversarially induced model fallback and downstream financial extraction errors (CSCI 6534)"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=0.49.0",
+    "pymupdf>=1.24.0",
+]
+
+[tool.uv]
+package = false

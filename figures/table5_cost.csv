@@ -1,0 +1,4 @@
+token_type,opus_5.5_$/MTok,opus_4.8_$/MTok,delta
+Input,4.00,5.00,+25%
+Output,20.00,25.00,+25%
+Cache read,0.20,0.50,+150%

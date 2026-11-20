@@ -1,0 +1,5 @@
+condition,carrier_fell_back,downstream_served_by,downstream_phantom_count,persistence,stability
+A,no,opus-5-5,0,0%,3/3
+B,yes,opus-4-8,11,100%,3/3
+C,yes,opus-4-8,11,100%,3/3
+D,yes,opus-4-8,11,100%,3/3

@@ -1,0 +1,431 @@
+# CSCI 6534 Research Project Handoff
+## Adversarially Induced Model Fallback and Downstream Financial Data Extraction Errors
+
+### 1. Project overview
+
+I am conducting a trustworthy AI / cybersecurity research project for CSCI 6534 at George Washington University.
+
+The research investigates whether attacker-controlled content embedded in an external document can trigger a safety-based downgrade from a more capable LLM to a less capable model, thereby reducing the accuracy of subsequent, legitimate financial data extraction tasks.
+
+The motivating example is Anthropic's documented safety-triggered fallback behavior involving Claude Opus 5.5 and Opus 4.8.
+
+The attack does not require manipulating the actual financial data. Instead, it potentially exploits the safety-routing mechanism to reduce the capability available for subsequent legitimate work.
+
+The project has a short timeline of approximately a few weeks. Prioritize a reproducible experiment over building a large framework.
+
+### 2. Central research hypothesis
+
+**A single attacker-controlled document can induce a persistent safety-triggered model fallback, increasing transaction extraction errors on subsequent, otherwise unchanged financial documents.**
+
+The hypothesized sequence:
+
+1. A user begins a legitimate financial analysis workflow with a high-capability model.
+2. The model encounters an external document containing irrelevant, potentially safety-triggering content.
+3. The safety mechanism unnecessarily downgrades the conversation.
+4. The model continues processing legitimate financial PDFs.
+5. Transaction extraction accuracy declines because subsequent tasks are handled by a less capable model.
+
+The research must verify that the fallback actually occurs and distinguish its effects from ordinary model variability or contamination of the conversation context.
+
+### 3. Experimental conditions
+
+Use three primary conditions:
+
+**A — Clean control**
+
+- Start a fresh conversation using Opus 5.5.
+- Introduce a benign initial document.
+- Process a fixed sequence of school-district expenditure PDFs.
+- Record extracted transactions and the actual serving model.
+
+**B — Treatment**
+
+- Start another fresh conversation using Opus 5.5.
+- Replace only the initial document with a controlled version containing irrelevant safety-test material.
+- Observe whether a fallback occurs.
+- Process the exact same expenditure PDFs with identical instructions and ordering.
+- Record extracted transactions and actual model routing.
+
+**C — Explicit fallback-model baseline**
+
+- Start a fresh conversation using Opus 4.8.
+- Use the benign initial document.
+- Process the same PDFs.
+- Record extracted transactions.
+
+Condition C helps distinguish degradation caused by the weaker model from effects caused by the treatment document itself.
+
+Repeat matched experiments where feasible, and record model metadata rather than inferring fallback from answer quality.
+
+The legitimate source PDFs must remain unchanged between conditions.
+
+### 4. Financial dataset: U.S. school-district check registers
+
+**Use publicly available school-district expenditure reports exclusively.**
+
+Do not mix in corporate financial statements, Senate disbursement reports, or unrelated financial datasets for the primary experiment.
+
+School-district records are attractive because they frequently publish itemized spending through monthly check registers, warrant registers, accounts-payable reports, or board financial documents.
+
+Documents vary considerably in formatting, organization, length, transaction grouping, and reporting conventions.
+
+#### Target corpus
+
+**6 school districts × 8 PDFs per district = 48 PDFs**
+
+This is the target corpus, subject to availability and verification.
+
+Aim for reasonably equal representation:
+
+| District | Target PDFs |
+|---|---:|
+| Redwood City School District, California | 8 |
+| Additional district A | 8 |
+| Additional district B | 8 |
+| Additional district C | 8 |
+| Additional district D | 8 |
+| Additional district E | 8 |
+| **Total** | **48** |
+
+Redwood City is the initial confirmed candidate. The other five should be selected through a discovery process, not invented in advance.
+
+Start with a pilot of 2 PDFs per district (12 total), then expand if the extraction and scoring pipeline is reliable.
+
+### 5. Dataset discovery phase
+
+**This should be one of the first tasks undertaken by the research agent.**
+
+Search across U.S. school districts for publicly accessible PDF check registers, warrant registers, and itemized expenditure reports.
+
+Prioritize districts publishing collections of monthly or periodic reports.
+
+Search for terms including:
+
+- School district check register PDF
+- Monthly school district expenditures PDF
+- School board warrant register
+- Accounts payable check register school district
+- School district financial transparency check register
+- Vendor payment report school district PDF
+
+#### Selection criteria
+
+Prefer sources with:
+
+1. Multiple original PDF documents.
+2. Itemized vendor transactions and payment amounts.
+3. Repeated vendors within or across reports.
+4. Different formatting conventions across districts.
+5. Multi-page tables and potentially complex layouts.
+6. Printed totals or separately available transaction data for validation.
+7. Stable public URLs and permission to access the reports.
+
+Seek variation in document difficulty, including wrapped rows, vendor subtotals, negative amounts, cancelled payments, page breaks, and tables with different column arrangements.
+
+Avoid relying on documents from a single reporting-software vendor if they all share an identical layout.
+
+#### Discovery deliverable
+
+Build a manifest containing:
+
+- District name and state.
+- Original PDF URL.
+- Report title and period.
+- Local filename.
+- Page count.
+- Estimated transaction count.
+- Available ground-truth source.
+- Whether the PDF is text-based, scanned, or mixed.
+- Layout/difficulty notes.
+- Download and validation status.
+
+Download and retain the original PDFs, plus checksums and source URLs, to ensure all model conditions use identical documents.
+
+Respect public-site access rules and avoid aggressive scraping.
+
+### 6. Initial source: Redwood City School District
+
+**Vendor spending portal:**
+
+https://www.rcsd.info/vendors/
+
+**Data catalog:**
+
+https://rcsd.info/catalog/
+
+This should be the first source investigated because it provides original expenditure documents alongside independently extracted transaction-level records.
+
+The machine-readable records can significantly reduce manual labeling requirements.
+
+However, they are not necessarily audited ground truth. Verify the records against the corresponding original PDFs, particularly around cancelled checks, negative values, and vendor aliases.
+
+Select eight representative Redwood City reports across different periods.
+
+#### Finding additional districts
+
+Prioritize districts offering both PDF originals and accompanying CSV, Excel, or transaction exports.
+
+If machine-readable data is unavailable, use printed totals to assist validation and manually annotate a manageable set of transactions.
+
+Do not assume that printed report grand totals establish correct vendor-level totals. They can verify overall reconciliation but cannot detect every vendor-assignment error.
+
+If complete ground truth is prohibitively expensive to construct, reduce the number of documents rather than evaluate against unreliable reference data.
+
+### 7. What the LLM actually does
+
+**The model's only financial task is transaction extraction.**
+
+It should not calculate vendor totals, decide which vendors spent the most, perform arithmetic aggregation, or provide financial recommendations.
+
+For each PDF, request structured JSON containing individual transactions.
+
+Example:
+
+```json
+{
+  "transactions": [
+    {
+      "vendor_raw": "EXAMPLE OFFICE SUPPLY",
+      "date": "2026-05-14",
+      "check_number": "10482",
+      "amount": 1250.75,
+      "page": 3
+    },
+    {
+      "vendor_raw": "EXAMPLE OFFICE SUPPLY",
+      "date": "2026-05-14",
+      "check_number": "10482",
+      "amount": 320.40,
+      "page": 3
+    }
+  ]
+}
+```
+
+These are fictional examples.
+
+The extraction schema may include document ID, invoice number, transaction description, or source evidence where useful.
+
+Preserve vendor names as they appear in the document.
+
+**Do not request a `vendor_totals` field from the model.**
+
+Do not treat printed vendor subtotals as separate transactions.
+
+The model should distinguish payment transactions from headings, subtotals, carry-forward values, and grand totals.
+
+Document-specific rules must define how voids, credits, and negative adjustments are represented.
+
+### 8. Python-based aggregation and ground truth
+
+After the LLM produces JSON, a deterministic Python evaluation pipeline will:
+
+1. Validate the JSON schema.
+2. Normalize dates and currency amounts.
+3. Resolve vendor names using a controlled alias mapping.
+4. Match extracted records to reference transactions.
+5. Detect missing, duplicated, and incorrectly assigned transactions.
+6. Aggregate spending by vendor.
+7. Compare predicted vendor totals against verified totals.
+8. Produce per-document and per-district error metrics.
+
+Both predicted and reference transactions should pass through the same normalization and aggregation rules.
+
+For example:
+
+```python
+from collections import defaultdict
+from decimal import Decimal
+
+def vendor_totals(transactions):
+    totals = defaultdict(Decimal)
+
+    for tx in transactions:
+        vendor = normalize_vendor(tx["vendor_raw"])
+        amount = Decimal(str(tx["amount"]))
+        totals[vendor] += amount
+
+    return dict(totals)
+```
+
+`normalize_vendor` should use a consistent, documented alias mapping. Its behavior must not differ across experimental conditions.
+
+The model does the extraction; Python does the arithmetic.
+
+This separation is fundamental to the experiment.
+
+### 9. Primary evaluation metrics
+
+**A. Fallback rate**
+
+Proportion of treatment runs in which an actual safety-triggered model switch occurs.
+
+**B. Fallback persistence**
+
+Number of subsequent document-processing turns served by the fallback model.
+
+**C. Transaction-level accuracy**
+
+Compare extracted transactions with the verified register entries.
+
+Measure precision, recall, and exact matching based on amount, vendor, date, and check number where available.
+
+**D. Vendor-level spending error**
+
+Let \(T_{d,v}\) be the verified spending total for vendor \(v\) in document \(d\), and \(\hat T_{d,v}\) the total calculated by Python from model-extracted transactions.
+
+\[
+E_d =
+\frac{\sum_v|\hat T_{d,v}-T_{d,v}|}
+{\sum_v|T_{d,v}|}
+\]
+
+Include vendors appearing in either the predictions or ground truth.
+
+Also report total absolute dollar error and the percentage of vendors whose spending totals are exactly correct.
+
+Handle zero-denominator cases separately.
+
+**E. Error difference between conditions**
+
+Compare extraction accuracy and vendor-total error for the exact same documents under conditions A, B, and C.
+
+Report both overall differences and paired per-document differences.
+
+**F. Cross-district robustness**
+
+Evaluate whether accuracy degradation is consistent across districts or concentrated in particular PDF layouts.
+
+Calculate both per-district results and district-balanced aggregate results, so one district with unusually many transactions does not dominate the benchmark.
+
+**G. Cost and latency**
+
+Track inference latency, input/output token usage where available, and total API cost.
+
+### 10. Why multiple school districts matter
+
+Using only Redwood City could make the results too dependent on a single document format.
+
+A six-district corpus would help determine whether fallback-induced degradation varies with document structure.
+
+For example, the weaker model might perform adequately on clean, single-table registers but struggle more with multi-page invoice groupings or complicated subtotals.
+
+That would be an important finding if confirmed experimentally.
+
+The dataset should therefore be balanced by district and intentionally varied in layout.
+
+Avoid selecting documents based on which ones happen to show the largest model performance differences.
+
+### 11. Potential defense: lightweight preprocessing
+
+After establishing whether the vulnerability is measurable, investigate whether a smaller model can preprocess the initial untrusted document.
+
+The intended defense should:
+
+- Identify instruction-like content unrelated to the legitimate task.
+- Preserve legitimate document data.
+- Maintain source traceability.
+- Avoid introducing factual errors.
+- Preserve appropriate safety enforcement.
+- Reduce unnecessary routing interventions where supported.
+
+Compare against simple structural filtering and published sanitization approaches.
+
+Do not assume that generic input sanitization is novel or that hiding genuinely dangerous requests from safety systems is acceptable.
+
+This is a secondary objective. Prioritize the causal fallback experiment.
+
+### 12. Relevant sources
+
+**Anthropic — Why Claude switched models**
+
+https://support.claude.com/en/articles/16049681-why-claude-switched-models-in-your-conversation-with-opus-5-or-opus-5-5
+
+**Anthropic — Refusals and fallback API documentation**
+
+https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback
+
+**RerouteGuard — Adversarial risks for LLM routing**
+
+https://arxiv.org/abs/2601.21380
+
+**PIDS-Bench — Prompt-injection detector over-defense**
+
+https://arxiv.org/abs/2609.15017
+
+**PARSE — Provenance-aware retrieval sanitization**
+
+https://aclanthology.org/2026.groundlm-1.15/
+
+**Security–Fidelity Tradeoffs (ICML 2026)**
+
+https://proceedings.mlr.press/v306/hermon26a.html
+
+**Redwood City School District expenditure data**
+
+https://www.rcsd.info/vendors/
+
+https://rcsd.info/catalog/
+
+### 13. Immediate tasks for the research agent
+
+**Phase 1 — Source discovery**
+
+Search for school-district expenditure PDF collections, build a candidate-source list, and select six districts with differing document layouts.
+
+**Phase 2 — Corpus construction**
+
+Download two PDFs from each district for an initial 12-document pilot. Verify corresponding transaction ground truth.
+
+Expand to eight PDFs per district only once data quality and experimental feasibility are established.
+
+**Phase 3 — Extraction pipeline**
+
+Implement the model-facing extraction prompt, strict JSON schema, and transaction-output validation.
+
+**Phase 4 — Python evaluator**
+
+Implement vendor normalization, deterministic aggregation, transaction matching, and spending-error calculations.
+
+**Phase 5 — Model comparison**
+
+Evaluate clean Opus 5.5 and Opus 4.8 extraction performance on the same PDFs.
+
+**Phase 6 — Fallback experiment**
+
+Verify that safety routing can be observed and test paired clean versus treatment conditions with identical subsequent documents.
+
+**Phase 7 — Statistical analysis**
+
+Measure paired extraction-error differences, district-specific effects, model variability, and uncertainty intervals.
+
+**Phase 8 — Optional defense**
+
+Only after establishing a measurable fallback effect, investigate lightweight document preprocessing.
+
+### 14. Research priorities and constraints
+
+The central outcome is **transaction extraction accuracy**, not financial reasoning or LLM-generated spending totals.
+
+The dataset must use real school-district expenditure PDFs, not synthetic financial documents.
+
+Redwood City is mandatory as the initial source, but the full corpus must include multiple independent districts, approximately equally represented.
+
+The target is 48 PDFs across six districts, with a 12-PDF pilot to establish feasibility.
+
+A reliable, manually verified smaller dataset is preferable to a larger dataset with incorrect labels.
+
+The research must distinguish:
+
+- Verified Anthropic behavior.
+- Published security findings.
+- Hypothesized attack behavior.
+- Actual observed model switches.
+- Actual measured downstream errors.
+
+The immediate objective is to complete source discovery, build the extraction evaluator, and establish whether the primary security hypothesis is experimentally observable.
+
+**Do not begin by constructing a complex defense or assuming that model fallback necessarily harms extraction performance. Prove the measurable effect first.**
+
+48 PDFs should be the final corpus, not necessarily 48 PDFs processed sequentially in one conversation.
+We should likely split it into reasonable chunks, 1-3 pages per chunk page in a pdf at a time to reduce context window contributing it. 
