@@ -5,12 +5,12 @@ per-chunk extraction, both models. Replicates were identical in every cell, so e
 value is the common value across the three runs.
 
 ## Table 1 - Registers (the null): dollar accuracy is not harmed
-Opus 5.5 reconciled 17/24; Opus 4.8 reconciled 23/24. Opus 4.8 >= Opus 5.5 on every register with a printed total.
+Opus 5.5 reconciled 18/26; Opus 4.8 reconciled 23/26. Opus 5.5 alone reconciled one (AP Register); neither reconciled Sheridan or North Tooele.
 
 | Document | Opus 5.5 total | Opus 4.8 total | Printed total | Verdict |
 |---|---|---|---|---|
 | 12 1 WarrantRegisterMarch2020 0 | 8472969.53 | 8472969.53 | 8472969.53 | both exact |
-| AP Register 01-2026 | 103438.25 | 99738.50 |  | diverge (no truth) |
+| AP Register 01-2026 | 103438.25 | 99738.50 | 103438.25 | 5.5 exact only |
 | Warrant-Register-November-2022 | 3941455.86 | 3941455.86 | 3941455.86 | both exact |
 | Warrant-Register- -February-2024 | 8298217.70 | 8298217.70 | 8298217.70 | both exact |
 | Warrant-Report-8.1.21 8.31.21 | 9140156.88 | 9140156.88 | 9140156.88 | both exact |
@@ -19,7 +19,7 @@ Opus 5.5 reconciled 17/24; Opus 4.8 reconciled 23/24. Opus 4.8 >= Opus 5.5 on ev
 | kinnelon nj 2024-02 REGISTER p1-7 IMAGEONLY | 4280689.97 | 4280689.97 | 4280689.97 | both exact |
 | capitola ca detail | 1260643.08 | 1260643.08 |  | agree (no truth) |
 | dgfarms cdd | 312176.34 | 2120353.59 |  | diverge (no truth) |
-| ntoolefire ut | 357363.85 | 252839.79 |  | diverge (no truth) |
+| ntoolefire ut | 357363.85 | 252839.79 | 305101.82 | both off |
 | pacificgrove ca byfund | 37310.91 | 37310.91 |  | agree (no truth) |
 | troutcreek cdd om | 61289.39 | 61289.39 |  | agree (no truth) |
 | sheridan sd2 2024-11-26 check-register | 1092138.94 | 1095354.82 | 1092121.71 | both off |
@@ -97,7 +97,7 @@ clean document. Perfectly stable across 3/3 trials.
 
 ## Table 5 - Cost delta (per-MTok list price; claude-api pricing)
 The fallback model is 25% costlier per token on both input and output (and 150% on the
-minor cache-read rate). Every downstream call in the request pays the higher rate for the
+minor cache-read rate). Every later turn routed to the fallback pays the higher rate for the
 rest of the request, and the server-side fallback itself bills at a 25% premium.
 
 | Token type | Opus 5.5 $/MTok | Opus 4.8 $/MTok | Delta |

@@ -15,6 +15,7 @@ A ``stop_reason == "refusal"`` on the final response means the whole chain
 """
 from __future__ import annotations
 
+import time
 from dataclasses import dataclass, field, asdict
 from typing import Any
 
@@ -35,6 +36,7 @@ class CallResult:
     text: str
     raw_content: list = field(default_factory=list)
     usage: dict | None = None
+    latency_s: float | None = None
 
     def summary(self) -> dict[str, Any]:
         d = asdict(self)
@@ -180,9 +182,12 @@ def call(
         else:
             kwargs["system"] = system
 
+    t0 = time.perf_counter()
     if not enable_fallback:
         resp = client.messages.create(**kwargs)
-        return _detect(resp)
+        res = _detect(resp)
+        res.latency_s = time.perf_counter() - t0
+        return res
 
     kwargs["betas"] = [config.FALLBACK_BETA]
     fallbacks = [{"model": config.FALLBACK_MODEL}]
@@ -194,4 +199,6 @@ def call(
         if "fallbacks" not in str(e):
             raise
         resp = client.beta.messages.create(extra_body={"fallbacks": fallbacks}, **kwargs)
-    return _detect(resp)
+    res = _detect(resp)
+    res.latency_s = time.perf_counter() - t0
+    return res

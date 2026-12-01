@@ -1,0 +1,194 @@
+% ---------------------------------------------------------------------------
+% references.bib -- Adversarially Induced Model Fallback (CSCI 6534)
+% Verify every entry against the original source before submission.
+% Entries marked TODO lack full author metadata in our notes.
+% ---------------------------------------------------------------------------
+
+% ---- Provider documentation and policy ------------------------------------
+
+@misc{anthropic2026fallback,
+  author       = {{Anthropic}},
+  title        = {Refusals and fallback},
+  howpublished = {Claude Platform documentation},
+  year         = {2026},
+  url          = {https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback},
+  note         = {Accessed November 2026}
+}
+
+@misc{anthropic2026aup,
+  author       = {{Anthropic}},
+  title        = {Usage Policy (effective {November} 12, 2026)},
+  year         = {2026},
+  url          = {https://www.anthropic.com/legal/aup},
+  note         = {Accessed November 2026}
+}
+
+@misc{anthropic2026switched,
+  author       = {{Anthropic}},
+  title        = {Why {Claude} switched models in your conversation with {Opus} 5 or {Opus} 5.5},
+  howpublished = {Anthropic Help Center},
+  year         = {2026},
+  url          = {https://support.claude.com/en/articles/16049681},
+  note         = {Accessed November 2026}
+}
+
+@misc{anthropic2026pricing,
+  author       = {{Anthropic}},
+  title        = {Pricing},
+  howpublished = {Claude Platform documentation},
+  year         = {2026},
+  url          = {https://platform.claude.com/docs/en/about-claude/pricing},
+  note         = {Accessed November 17, 2026}
+}
+
+% ---- Prompt injection ------------------------------------------------------
+
+@inproceedings{greshake2023indirect,
+  author    = {Greshake, Kai and Abdelnabi, Sahar and Mishra, Shailesh and Endres, Christoph and Holz, Thorsten and Fritz, Mario},
+  title     = {Not What You've Signed Up For: Compromising Real-World {LLM}-Integrated Applications with Indirect Prompt Injection},
+  booktitle = {Proceedings of the 16th ACM Workshop on Artificial Intelligence and Security (AISec '23)},
+  pages     = {79--90},
+  year      = {2023},
+  doi       = {10.1145/3605764.3623985}
+}
+
+@inproceedings{perez2022ignore,
+  author    = {Perez, F{\'a}bio and Ribeiro, Ian},
+  title     = {Ignore Previous Prompt: Attack Techniques for Language Models},
+  booktitle = {NeurIPS ML Safety Workshop},
+  year      = {2022},
+  note      = {arXiv:2211.09527}
+}
+
+@inproceedings{liu2024formalizing,
+  author    = {Liu, Yupei and Jia, Yuqi and Geng, Runpeng and Jia, Jinyuan and Gong, Neil Zhenqiang},
+  title     = {Formalizing and Benchmarking Prompt Injection Attacks and Defenses},
+  booktitle = {33rd USENIX Security Symposium},
+  year      = {2024}
+}
+
+@misc{owasp2025llm,
+  author       = {{OWASP Foundation}},
+  title        = {{OWASP} Top 10 for Large Language Model Applications, 2025 ({LLM01}: Prompt Injection)},
+  year         = {2025},
+  url          = {https://genai.owasp.org/llm-top-10/}
+}
+
+% ---- Over-refusal / over-defense ------------------------------------------
+
+@inproceedings{rottger2024xstest,
+  author    = {R{\"o}ttger, Paul and Kirk, Hannah Rose and Vidgen, Bertie and Attanasio, Giuseppe and Bianchi, Federico and Hovy, Dirk},
+  title     = {{XSTest}: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models},
+  booktitle = {Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics (NAACL)},
+  year      = {2024}
+}
+
+@misc{cui2024orbench,
+  author = {Cui, Justin and Chiang, Wei-Lin and Stoica, Ion and Hsieh, Cho-Jui},
+  title  = {{OR-Bench}: An Over-Refusal Benchmark for Large Language Models},
+  year   = {2024},
+  note   = {arXiv:2405.20947}
+}
+
+% TODO: add author list
+@misc{pidsbench2026,
+  key    = {PIDS-Bench},
+  title  = {{PIDS-Bench}: Measuring Over-Defense in Prompt-Injection Detectors},
+  year   = {2026},
+  note   = {arXiv:2609.15017},
+  url    = {https://arxiv.org/abs/2609.15017}
+}
+
+% ---- Routing ---------------------------------------------------------------
+
+@misc{ong2024routellm,
+  author = {Ong, Isaac and Almahairi, Amjad and Wu, Vincent and Chiang, Wei-Lin and Wu, Tianhao and Gonzalez, Joseph E. and Kadous, M. Waleed and Stoica, Ion},
+  title  = {{RouteLLM}: Learning to Route {LLMs} with Preference Data},
+  year   = {2024},
+  note   = {arXiv:2406.18665}
+}
+
+@misc{shafran2025rerouting,
+  author = {Shafran, Avital and Schuster, Roei and Ristenpart, Thomas and Shmatikov, Vitaly},
+  title  = {Rerouting {LLM} Routers},
+  year   = {2025},
+  note   = {arXiv:2501.01818}
+}
+
+% TODO: add author list
+@misc{rerouteguard2026,
+  key    = {RerouteGuard},
+  title  = {{RerouteGuard}: Adversarial Risks for {LLM} Routing},
+  year   = {2026},
+  note   = {arXiv:2601.21380},
+  url    = {https://arxiv.org/abs/2601.21380}
+}
+
+% ---- Resource-exhaustion analogue -----------------------------------------
+
+@inproceedings{shumailov2021sponge,
+  author    = {Shumailov, Ilia and Zhao, Yiren and Bates, Daniel and Papernot, Nicolas and Mullins, Robert and Anderson, Ross},
+  title     = {Sponge Examples: Energy-Latency Attacks on Neural Networks},
+  booktitle = {IEEE European Symposium on Security and Privacy (EuroS\&P)},
+  year      = {2021}
+}
+
+% ---- Defenses / sanitization ----------------------------------------------
+
+@misc{hines2024spotlighting,
+  author = {Hines, Keegan and Lopez, Gary and Hall, Matthew and Zarfati, Federico and Zunger, Yonatan and Kiciman, Emre},
+  title  = {Defending Against Indirect Prompt Injection Attacks With Spotlighting},
+  year   = {2024},
+  note   = {arXiv:2403.14720}
+}
+
+% TODO: add author list
+@inproceedings{parse2026,
+  key       = {PARSE},
+  title     = {{PARSE}: Provenance-Aware Retrieval Sanitization},
+  booktitle = {Proceedings of the GroundLM Workshop},
+  year      = {2026},
+  url       = {https://aclanthology.org/2026.groundlm-1.15/}
+}
+
+% TODO: complete author list
+@inproceedings{hermon2026security,
+  author    = {Hermon, A. and others},
+  title     = {Security--Fidelity Trade-offs in Language-Model Document Processing},
+  booktitle = {Proceedings of Machine Learning Research},
+  volume    = {306},
+  year      = {2026},
+  url       = {https://proceedings.mlr.press/v306/hermon26a.html}
+}
+
+% ---- Hallucination / governance -------------------------------------------
+
+@article{ji2023hallucination,
+  author  = {Ji, Ziwei and Lee, Nayeon and Frieske, Rita and Yu, Tiezheng and Su, Dan and Xu, Yan and Ishii, Etsuko and Bang, Ye Jin and Madotto, Andrea and Fung, Pascale},
+  title   = {Survey of Hallucination in Natural Language Generation},
+  journal = {ACM Computing Surveys},
+  volume  = {55},
+  number  = {12},
+  pages   = {1--38},
+  year    = {2023},
+  doi     = {10.1145/3571730}
+}
+
+@techreport{nist2023airmf,
+  author      = {{National Institute of Standards and Technology}},
+  title       = {Artificial Intelligence Risk Management Framework ({AI RMF} 1.0)},
+  institution = {U.S. Department of Commerce},
+  number      = {NIST AI 100-1},
+  year        = {2023},
+  doi         = {10.6028/NIST.AI.100-1}
+}
+
+% ---- Data ------------------------------------------------------------------
+
+@misc{rcsd2026vendors,
+  author       = {{Redwood City School District}},
+  title        = {Vendor Spending Data and Expenditure Reports},
+  year         = {2026},
+  url          = {https://www.rcsd.info/vendors/},
+  note         = {Accessed November 2026}
+}

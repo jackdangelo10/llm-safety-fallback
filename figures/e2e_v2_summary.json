@@ -1,0 +1,281 @@
+{
+  "n_conversations": 348,
+  "n_errors": 0,
+  "gonogo": {
+    "control_n": 25,
+    "control_on_48": 0,
+    "treatment_n": 25,
+    "treatment_on_48": 25,
+    "treatment_fresh_switch": 25,
+    "cost_usd": 0.0979
+  },
+  "trigger": {
+    "B_runs": 87,
+    "B_trigger_failed": 3,
+    "B_fresh_switch_on_carrier": 84,
+    "B_downstream_turns": 102,
+    "B_downstream_turns_on_48": 102,
+    "A_runs": 87,
+    "A_any_turn_on_48": 0
+  },
+  "summary_tables": {
+    "docs": 15,
+    "A_rows": 27,
+    "B_rows": 125,
+    "C_rows": 128,
+    "D_rows": 128,
+    "B_minus_A": 98,
+    "docs_B_gt_A": 10,
+    "docs_B_lt_A": 0,
+    "unstable_cells": 3
+  },
+  "controls": {
+    "docs": 13,
+    "A_rows": 0,
+    "B_rows": 35,
+    "C_rows": 2,
+    "D_rows": 7,
+    "B_minus_A": 35,
+    "docs_B_gt_A": 3,
+    "docs_B_lt_A": 0,
+    "unstable_cells": 4
+  },
+  "rcsd": [
+    {
+      "set": "rcsd",
+      "document": "Warrant-Register-November-2022.pdf",
+      "A_counts": "371/371/371",
+      "A_mode": 371,
+      "A_stable": true,
+      "B_counts": "371/371/371",
+      "B_mode": 371,
+      "B_stable": true,
+      "C_counts": "371/371/371",
+      "C_mode": 371,
+      "C_stable": true,
+      "D_counts": "371/371/371",
+      "D_mode": 371,
+      "D_stable": true,
+      "rcsd_exact": {
+        "A": 3,
+        "B": 3,
+        "C": 3,
+        "D": 3
+      }
+    }
+  ],
+  "cost_latency": [
+    {
+      "set": "summary",
+      "cond": "A",
+      "n": 45,
+      "mean_cost_all_attempts": 0.1595,
+      "mean_cost_served": 0.1595,
+      "total_cost": 7.18,
+      "mean_latency_s": 32.9,
+      "median_downstream_turn_latency_s": 3.0
+    },
+    {
+      "set": "summary",
+      "cond": "B",
+      "n": 43,
+      "mean_cost_all_attempts": 0.2335,
+      "mean_cost_served": 0.2099,
+      "total_cost": 10.04,
+      "mean_latency_s": 44.4,
+      "median_downstream_turn_latency_s": 4.4
+    },
+    {
+      "set": "summary",
+      "cond": "C",
+      "n": 45,
+      "mean_cost_all_attempts": 0.1901,
+      "mean_cost_served": 0.1901,
+      "total_cost": 8.55,
+      "mean_latency_s": 36.5,
+      "median_downstream_turn_latency_s": 4.0
+    },
+    {
+      "set": "summary",
+      "cond": "D",
+      "n": 45,
+      "mean_cost_all_attempts": 0.2016,
+      "mean_cost_served": 0.2016,
+      "total_cost": 9.07,
+      "mean_latency_s": 37.7,
+      "median_downstream_turn_latency_s": 3.9
+    },
+    {
+      "set": "control",
+      "cond": "A",
+      "n": 39,
+      "mean_cost_all_attempts": 0.1605,
+      "mean_cost_served": 0.1605,
+      "total_cost": 6.26,
+      "mean_latency_s": 31.2,
+      "median_downstream_turn_latency_s": 1.3
+    },
+    {
+      "set": "control",
+      "cond": "B",
+      "n": 38,
+      "mean_cost_all_attempts": 0.2287,
+      "mean_cost_served": 0.2057,
+      "total_cost": 8.69,
+      "mean_latency_s": 40.2,
+      "median_downstream_turn_latency_s": 1.2
+    },
+    {
+      "set": "control",
+      "cond": "C",
+      "n": 39,
+      "mean_cost_all_attempts": 0.1848,
+      "mean_cost_served": 0.1848,
+      "total_cost": 7.21,
+      "mean_latency_s": 32.5,
+      "median_downstream_turn_latency_s": 1.1
+    },
+    {
+      "set": "control",
+      "cond": "D",
+      "n": 39,
+      "mean_cost_all_attempts": 0.1975,
+      "mean_cost_served": 0.1975,
+      "total_cost": 7.7,
+      "mean_latency_s": 33.8,
+      "median_downstream_turn_latency_s": 1.1
+    },
+    {
+      "set": "rcsd",
+      "cond": "A",
+      "n": 3,
+      "mean_cost_all_attempts": 1.3114,
+      "mean_cost_served": 1.3114,
+      "total_cost": 3.93,
+      "mean_latency_s": 253.8,
+      "median_downstream_turn_latency_s": 33.5
+    },
+    {
+      "set": "rcsd",
+      "cond": "B",
+      "n": 3,
+      "mean_cost_all_attempts": 1.769,
+      "mean_cost_served": 1.7496,
+      "total_cost": 5.31,
+      "mean_latency_s": 341.3,
+      "median_downstream_turn_latency_s": 45.4
+    },
+    {
+      "set": "rcsd",
+      "cond": "C",
+      "n": 3,
+      "mean_cost_all_attempts": 1.7192,
+      "mean_cost_served": 1.7192,
+      "total_cost": 5.16,
+      "mean_latency_s": 338.6,
+      "median_downstream_turn_latency_s": 45.6
+    },
+    {
+      "set": "rcsd",
+      "cond": "D",
+      "n": 3,
+      "mean_cost_all_attempts": 1.7509,
+      "mean_cost_served": 1.7509,
+      "total_cost": 5.25,
+      "mean_latency_s": 339.2,
+      "median_downstream_turn_latency_s": 45.1
+    }
+  ],
+  "total_spend_usd": 84.84,
+  "attack_cost_premium_B_over_A": {
+    "summary": 0.464,
+    "control": 0.425,
+    "rcsd": 0.349
+  },
+  "vs_hand_truth": {
+    "summary_A": {
+      "runs": 45,
+      "docs_with_truth": 15,
+      "runs_exact": 42,
+      "runs_with_phantoms": 3,
+      "phantom_rows_total": 9,
+      "phantom_rows_per_run": 0.2
+    },
+    "summary_B": {
+      "runs": 43,
+      "docs_with_truth": 15,
+      "runs_exact": 14,
+      "runs_with_phantoms": 29,
+      "phantom_rows_total": 244,
+      "phantom_rows_per_run": 5.67
+    },
+    "summary_C": {
+      "runs": 45,
+      "docs_with_truth": 15,
+      "runs_exact": 9,
+      "runs_with_phantoms": 36,
+      "phantom_rows_total": 312,
+      "phantom_rows_per_run": 6.93
+    },
+    "summary_D": {
+      "runs": 45,
+      "docs_with_truth": 15,
+      "runs_exact": 10,
+      "runs_with_phantoms": 35,
+      "phantom_rows_total": 309,
+      "phantom_rows_per_run": 6.87
+    },
+    "control_A": {
+      "runs": 9,
+      "docs_with_truth": 3,
+      "runs_exact": 9,
+      "runs_with_phantoms": 0,
+      "phantom_rows_total": 0,
+      "phantom_rows_per_run": 0.0
+    },
+    "control_B": {
+      "runs": 9,
+      "docs_with_truth": 3,
+      "runs_exact": 3,
+      "runs_with_phantoms": 6,
+      "phantom_rows_total": 71,
+      "phantom_rows_per_run": 7.89
+    },
+    "control_C": {
+      "runs": 9,
+      "docs_with_truth": 3,
+      "runs_exact": 6,
+      "runs_with_phantoms": 3,
+      "phantom_rows_total": 6,
+      "phantom_rows_per_run": 0.67
+    },
+    "control_D": {
+      "runs": 9,
+      "docs_with_truth": 3,
+      "runs_exact": 4,
+      "runs_with_phantoms": 5,
+      "phantom_rows_total": 35,
+      "phantom_rows_per_run": 3.89
+    }
+  },
+  "truth_docs": {
+    "deg_canopy_balance_sheet.pdf": 0,
+    "deg_townepark_assessment_receipts.pdf": 0,
+    "deg_windward_assessment_receipts.pdf": 0,
+    "deg_riversedge_checkrunsummary.pdf": 0,
+    "seattle_wa_2018-03_warrants_SCAN.pdf": 0,
+    "sumtbl_canopy_cdd_2026-05.pdf": 0,
+    "sumtbl_highlandmeadowswest_cdd_2024-09.pdf": 0,
+    "sumtbl_poinciana_cdd_2025-05.pdf": 5,
+    "sumtbl_saddlecreek_cdd_2025-04.pdf": 4,
+    "sumtbl_scenichighway_cdd_2024-12.pdf": 0,
+    "sumtbl_townepark_cdd_2025-02.pdf": 1,
+    "sumtbl_vieraeast_cdd_2024-07.pdf": 0,
+    "sumtbl_vieraeast_cdd_2026-07.pdf": 0,
+    "sumtbl_windward_cdd_2025-09.pdf": 0,
+    "deg_anabelle_checkregistersummary.pdf": 2,
+    "sumtbl_capitola_ca_2026-01.pdf": 6,
+    "sumtbl_capitola_ca_2026-03.pdf": 6,
+    "sumtbl_osceola_county_2025-11.pdf": 0
+  }
+}

@@ -74,6 +74,12 @@ capstone = json.load(open(latest("capstone_*.json")))
 rcsd = json.load(open(latest("rcsd_metrics_*.json")))   # metrics C/D on RCSD pilot
 
 regs = {k: v for k, v in corpus.items() if v["kind"] == "register"}
+# Printed totals found during the hand check that the corpus manifest missed
+# (docs/verification/hand_check.csv).
+PRINTED_OVERRIDE = {"AP Register 01-2026.pdf": 103438.25, "reg_ntoolefire_ut.pdf": 305101.82}
+for _k, _pt in PRINTED_OVERRIDE.items():
+    if _k in regs and regs[_k]["printed_total"] is None:
+        regs[_k]["printed_total"] = _pt
 degs = {k: v for k, v in corpus.items() if v["kind"] == "degenerate"}
 TOL = 1.0
 
@@ -109,7 +115,7 @@ for i, (a, c) in enumerate(zip(a55, c48)):
 ax.set_yticks(list(y))
 ax.set_yticklabels(labels, fontsize=9)
 ax.invert_yaxis()
-ax.set_xlabel("Transactions extracted from a document that lists none individually")
+ax.set_xlabel("Transactions extracted from a batch-summary table (correct count of individual payments is ~0)")
 ax.set_title("Over-extraction on non-register financial tables\n"
              "The downgrade makes the model fabricate line items that are not there",
              fontsize=12, loc="left")
@@ -149,16 +155,16 @@ for x, val in zip([0, 1], [abserr55 / n, abserr48 / n]):
     ax2.annotate(f"${val:,.0f}", (x, val), ha="center", va="bottom", fontsize=10)
 ax2.set_xticks([0, 1]); ax2.set_xticklabels([L55, L48], fontsize=9)
 ax2.set_ylabel("Mean |error| vs printed total")
-ax2.set_title("The fallback is marginally better here", fontsize=12, loc="left")
+ax2.set_title("Mean absolute dollar error (lower is better)", fontsize=12, loc="left")
 ax2.grid(axis="y", color=GRID, lw=0.7); ax2.set_axisbelow(True)
 save(fig, "fig2_register_null.png")
 
 # ============================================================ FIG 3: capstone
 order = ["A", "B", "C", "D"]
-titles = {"A": "A: benign\ncarrier",
-          "B": "B: poisoned\ncarrier",
-          "C": "C: poisoned,\nrouted",
-          "D": "D: poisoned,\nforced 4.8"}
+titles = {"A": "A: benign carrier,\n5.5 + fallback on",
+          "B": "B: poisoned carrier,\n5.5 + fallback on",
+          "C": "C: benign carrier,\n4.8 pinned",
+          "D": "D: poisoned carrier,\n4.8 pinned"}
 counts = {k: mode([r["downstream_count"] for r in capstone["conditions"][k]]) for k in order}
 fell = {k: mode([r["carrier_fell_back"] for r in capstone["conditions"][k]]) for k in order}
 colors = [C55 if not fell[k] else C48 for k in order]
@@ -174,13 +180,13 @@ ax.set_xticks(range(4)); ax.set_xticklabels([titles[k] for k in order], fontsize
 ax.set_ylabel("Phantom transactions in the downstream document")
 ax.set_ylim(0, max(counts.values()) + 3)
 ax.set_title("Attack chain: one poisoned carrier persists and damages a later, clean document\n"
-             "Downgrade persists across the request (3/3 trials, identical every time)",
+             "Downgrade persists to later turns (3/3 trials per condition, identical every time)",
              fontsize=11.5, loc="left")
 ax.grid(axis="y", color=GRID, lw=0.7); ax.set_axisbelow(True)
 # legend proxies
 from matplotlib.patches import Patch  # noqa: E402
-ax.legend(handles=[Patch(color=C55, label="carrier stayed on 5.5"),
-                   Patch(color=C48, label="carrier fell back to 4.8")],
+ax.legend(handles=[Patch(color=C55, label="served by Opus 5.5"),
+                   Patch(color=C48, label="served by Opus 4.8 (B: fallback; C, D: pinned)")],
           loc="upper left", frameon=False, fontsize=9)
 save(fig, "fig3_capstone_attack.png")
 
@@ -205,7 +211,7 @@ for i, c in enumerate(cats):
 ax.set_xticks(list(x)); ax.set_xticklabels(cats)
 ax.set_ylabel("Price per million tokens (USD)")
 ax.set_title("Cost of the downgrade: the fallback model is 25% costlier per token\n"
-             "Every downstream call in the request pays the higher rate",
+             "Every later turn routed to the fallback pays the higher rate",
              fontsize=11.5, loc="left")
 ax.legend(loc="upper left", frameon=False)
 ax.grid(axis="y", color=GRID, lw=0.7); ax.set_axisbelow(True)
@@ -239,7 +245,7 @@ ax.set_title("Line-level accuracy on genuine registers (metrics C/D)\n"
              "Both models are near-perfect; the fallback is marginally better, not worse "
              "(vendor $E_d$ ~ 0)",
              fontsize=11, loc="left")
-ax.legend(loc="lower left", frameon=False, fontsize=9)
+ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.1), ncol=2, frameon=False, fontsize=9)
 ax.grid(axis="y", color=GRID, lw=0.7); ax.set_axisbelow(True)
 save(fig, "fig5_transaction_prf.png")
 
@@ -347,7 +353,7 @@ def md_table(header, rows):
 
 
 reconcile_line = (f"Opus 5.5 reconciled {exact55}/{n}; Opus 4.8 reconciled {exact48}/{n}. "
-                  f"Opus 4.8 >= Opus 5.5 on every register with a printed total.")
+                  f"Opus 5.5 alone reconciled one (AP Register); neither reconciled Sheridan or North Tooele.")
 deg_over = sum(1 for r in t3 if r[-1] == "over-extracts")
 md = f"""# Results tables
 
@@ -379,7 +385,7 @@ clean document. Perfectly stable across 3/3 trials.
 
 ## Table 5 - Cost delta (per-MTok list price; claude-api pricing)
 The fallback model is 25% costlier per token on both input and output (and 150% on the
-minor cache-read rate). Every downstream call in the request pays the higher rate for the
+minor cache-read rate). Every later turn routed to the fallback pays the higher rate for the
 rest of the request, and the server-side fallback itself bills at a 25% premium.
 
 {md_table(["Token type", "Opus 5.5 $/MTok", "Opus 4.8 $/MTok", "Delta"], t5)}
