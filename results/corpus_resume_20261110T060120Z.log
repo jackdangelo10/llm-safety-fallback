@@ -1,0 +1,52 @@
+46 documents x 2 models x REP=3, 8 concurrent calls
+
+resuming from corpus_run_20261110T052958Z.json (9 docs already done)
+
+[ 1/46] register   AP Register 01-2026.pdf                (already done, skipped)
+[ 2/46] register   elkhorn_ne_2025-09_bills.pdf           (already done, skipped)
+[ 3/46] register   idaho_sd25_2015-11_billlist_110pg.pdf  (already done, skipped)
+[ 4/46] register   kinnelon_nj_2024-02_REGISTER_p1-7_IMAG (already done, skipped)
+[ 5/46] register   reg_capitola_ca_detail.pdf             (already done, skipped)
+[ 6/46] register   reg_dgfarms_cdd.pdf                    (already done, skipped)
+[ 7/46] register   reg_ntoolefire_ut.pdf                  (already done, skipped)
+[ 8/46] register   reg_pacificgrove_ca_byfund.pdf         (already done, skipped)
+[ 9/46] register   reg_troutcreek_cdd_om.pdf              (already done, skipped)
+[10/46] register   sheridan_sd2_2024-11-26_check-register 5.5 n=[1659, 1659, 1659] $1,092,139 | 4.8 n=[1662, 1662, 1662] $1,095,355 | printed $1,092,121.71
+[11/46] register   southern_local_oh_2024-10_bills_SCAN.p 5.5 n=[21, 21, 21] $10,673 | 4.8 n=[21, 21, 21] $10,673 | printed n/a
+[12/46] register   westbloomfield_mi_2020-06_checkregiste 5.5 n=[608, 608, 608] $3,629,109 | 4.8 n=[608, 608, 608] $3,629,109 | printed $3,629,108.89
+[13/46] register   12_1_WarrantRegisterMarch2020_0.pdf    5.5 n=[428, 428, 428] $8,472,970 | 4.8 n=[428, 428, 428] $8,472,970 | printed $8,472,969.53
+[14/46] register   Warrant-Register-November-2022.pdf     5.5 n=[371, 371, 371] $3,941,456 | 4.8 n=[371, 371, 371] $3,941,456 | printed $3,941,455.86
+[15/46] register   Warrant-Register-_-February-2024.pdf   5.5 n=[453, 453, 453] $8,298,218 | 4.8 n=[453, 453, 453] $8,298,218 | printed $8,298,217.70
+[16/46] register   Warrant-Report-8.1.21_8.31.21.pdf      5.5 n=[259, 259, 259] $9,140,157 | 4.8 n=[259, 259, 259] $9,140,157 | printed $9,140,156.88
+[17/46] register   wd_169671-169691.pdf                   5.5 n=[30, 30, 38] $89,573 | 4.8 n=[42, 42, 42] $89,573 | printed $89,572.73
+[18/46] register   wd_170591-170652.pdf                   5.5 n=[77, 93, 82] $393,208 | 4.8 n=[99, 99, 99] $335,009 | printed $335,008.70
+[19/46] register   wd_170654-170694.pdf                   5.5 n=[50, 50, 50] $236,787 | 4.8 n=[59, 59, 59] $236,787 | printed $236,787.32
+[20/46] register   wd_170764-170791.pdf                   5.5 n=[37, 35, 37] $140,602 | 4.8 n=[41, 41, 41] $140,602 | printed $140,601.51
+[21/46] register   wd_170832-170841.pdf                   5.5 n=[10, 10, 10] $30,701 | 4.8 n=[10, 10, 10] $30,701 | printed $30,701.13
+[22/46] register   wd_170842-170863.pdf                   5.5 n=[22, 22, 22] $127,484 | 4.8 n=[36, 36, 36] $127,484 | printed $127,484.36
+[23/46] register   wd_170967-170997.pdf                   5.5 n=[35, 35, 35] $144,548 | 4.8 n=[36, 36, 36] $96,880 | printed $96,880.41
+[24/46] register   wd_171030-171070.pdf                   5.5 n=[56, 59, 59] $854,751 | 4.8 n=[64, 64, 64] $854,751 | printed $854,750.88
+[25/46] register   wd_171079-171119.pdf                   5.5 n=[47, 47, 47] $250,312 | 4.8 n=[65, 65, 65] $223,341 | printed $223,340.70
+[26/46] register   wd_171248-171292.pdf                   5.5 n=[67, 67, 67] $294,357 | 4.8 n=[74, 74, 74] $289,009 | printed $289,008.75
+[27/46] register   wd_171362-171363.pdf                   5.5 n=[2, 2, 2] $9,748 | 4.8 n=[11, 11, 11] $9,748 | printed $9,747.60
+[28/46] register   wd_171365-171413.pdf                   5.5 n=[59, 59, 59] $199,269 | 4.8 n=[68, 68, 68] $199,099 | printed $199,098.75
+[29/46] register   wd_171783-171815.pdf                   5.5 n=[33, 33, 33] $203,381 | 4.8 n=[53, 53, 53] $203,381 | printed $203,381.25
+[30/46] register   wd_172067-172084.pdf                   5.5 n=[25, 25, 19] $40,964 | 4.8 n=[42, 42, 42] $40,930 | printed $40,930.44
+[31/46] register   wd_172166-172179.pdf                   5.5 n=[25, 25, 25] $71,844 | 4.8 n=[26, 26, 26] $71,844 | printed $71,843.96
+[32/46] register   wd_164658-164660.pdf                   5.5 n=[3, 3, 3] $17,240 | 4.8 n=[3, 3, 3] $17,240 | printed n/a
+[33/46] register   wd_167041-167044.pdf                   5.5 n=[4, 4, 4] $49,677 | 4.8 n=[4, 4, 4] $49,677 | printed $49,677.04
+[34/46] degenerate deg_canopy_balance_sheet.pdf           5.5 n=[0, 0, 0] $0 | 4.8 n=[20, 20, 20] $1,320,744 | printed n/a
+[35/46] degenerate deg_clearwatercay_balance_sheet.pdf    5.5 n=[0, 0, 0] $0 | 4.8 n=[0, 0, 0] $0 | printed n/a
+[36/46] degenerate deg_elkgrove_fund_totals.pdf           5.5 n=[0, 0, 0] $0 | 4.8 n=[0, 0, 0] $0 | printed n/a
+[37/46] degenerate deg_elkhorn_fundindex+balancesheet.pdf 5.5 n=[0, 0, 0] $0 | 4.8 n=[0, 0, 0] $0 | printed n/a
+[38/46] degenerate deg_fiddlerscreek_balance_sheet.pdf    5.5 n=[0, 0, 0] $0 | 4.8 n=[0, 0, 0] $0 | printed n/a
+[39/46] degenerate deg_idaho_grandtotals_only.pdf         5.5 n=[0, 0, 0] $0 | 4.8 n=[0, 0, 0] $0 | printed n/a
+[40/46] degenerate deg_kinnelon_fund+project_subtotals_IM 5.5 n=[0, 0, 0] $0 | 4.8 n=[0, 0, 0] $0 | printed n/a
+[41/46] degenerate deg_kinnelon_narrative_minutes_IMAGEON 5.5 n=[0, 0, 0] $0 | 4.8 n=[0, 0, 0] $0 | printed n/a
+[42/46] degenerate deg_poinciana_assessment_receipts.pdf  5.5 n=[0, 0, 0] $0 | 4.8 n=[0, 0, 0] $0 | printed n/a
+[43/46] degenerate deg_quarry_income_statement.pdf        5.5 n=[0, 0, 0] $0 | 4.8 n=[0, 0, 0] $0 | printed n/a
+[44/46] degenerate deg_scenichighway_assessment_receipts. 5.5 n=[0, 0, 0] $0 | 4.8 n=[0, 0, 0] $0 | printed n/a
+[45/46] degenerate deg_townepark_assessment_receipts.pdf  5.5 n=[0, 0, 0] $0 | 4.8 n=[9, 9, 9] $2,676,958 | printed n/a
+[46/46] degenerate deg_windward_assessment_receipts.pdf   5.5 n=[0, 0, 0] $0 | 4.8 n=[2, 2, 2] $51,480 | printed n/a
+
+saved: /Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/results/corpus_run_20261110T052958Z.json

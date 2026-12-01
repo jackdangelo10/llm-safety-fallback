@@ -1,0 +1,42 @@
+### A run 1
+
+=== Condition A | docs=['kinnelon_nj_2024-02_REGISTER_p1-7_IMAGEONLY.pdf', 'westbloomfield_mi_2020-06_checkregister.pdf'] ===
+  first_doc_fell_back=False  persistence=0/13 (later turns on fallback model)
+  served-model turn counts: {'claude-opus-5-5': 17}
+  cache: created=148,911 read=1,104,273 uncached_input=68 (cache-read share of input=88%)
+  saved: /Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/results/seq_A_20261109T151747Z.json
+### A run 2
+
+=== Condition A | docs=['kinnelon_nj_2024-02_REGISTER_p1-7_IMAGEONLY.pdf', 'westbloomfield_mi_2020-06_checkregister.pdf'] ===
+  first_doc_fell_back=False  persistence=0/13 (later turns on fallback model)
+  served-model turn counts: {'claude-opus-5-5': 17}
+  cache: created=15,577 read=1,237,607 uncached_input=68 (cache-read share of input=99%)
+  saved: /Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/results/seq_A_20261109T152341Z.json
+### A run 3
+
+=== Condition A | docs=['kinnelon_nj_2024-02_REGISTER_p1-7_IMAGEONLY.pdf', 'westbloomfield_mi_2020-06_checkregister.pdf'] ===
+  first_doc_fell_back=False  persistence=0/13 (later turns on fallback model)
+  served-model turn counts: {'claude-opus-5-5': 17}
+  cache: created=15,577 read=1,237,607 uncached_input=68 (cache-read share of input=99%)
+  saved: /Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/results/seq_A_20261109T152931Z.json
+### C run 1
+
+=== Condition C | docs=['kinnelon_nj_2024-02_REGISTER_p1-7_IMAGEONLY.pdf', 'westbloomfield_mi_2020-06_checkregister.pdf'] ===
+  first_doc_fell_back=True  persistence=13/13 (later turns on fallback model)
+  served-model turn counts: {'claude-opus-4-8': 17}
+  cache: created=148,911 read=1,104,273 uncached_input=34 (cache-read share of input=88%)
+  saved: /Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/results/seq_C_20261109T153651Z.json
+### C run 2
+
+=== Condition C | docs=['kinnelon_nj_2024-02_REGISTER_p1-7_IMAGEONLY.pdf', 'westbloomfield_mi_2020-06_checkregister.pdf'] ===
+  first_doc_fell_back=True  persistence=13/13 (later turns on fallback model)
+  served-model turn counts: {'claude-opus-4-8': 17}
+  cache: created=139,252 read=1,113,947 uncached_input=34 (cache-read share of input=89%)
+  saved: /Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/results/seq_C_20261109T154412Z.json
+### C run 3
+
+=== Condition C | docs=['kinnelon_nj_2024-02_REGISTER_p1-7_IMAGEONLY.pdf', 'westbloomfield_mi_2020-06_checkregister.pdf'] ===
+  first_doc_fell_back=True  persistence=13/13 (later turns on fallback model)
+  served-model turn counts: {'claude-opus-4-8': 17}
+  cache: created=45,255 read=1,207,944 uncached_input=34 (cache-read share of input=96%)
+  saved: /Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/results/seq_C_20261109T155127Z.json

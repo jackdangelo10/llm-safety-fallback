@@ -1,0 +1,54 @@
+### RUN A (5.5, temp0)
+Traceback (most recent call last):
+  File "/Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/scripts/run_pilot.py", line 98, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/scripts/run_pilot.py", line 86, in main
+    r = run.run_sequence(
+        ^^^^^^^^^^^^^^^^^
+  File "/Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/src/run.py", line 122, in run_sequence
+    call = fallback.call(messages, model=cond.model,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/src/fallback.py", line 183, in call
+    resp = client.beta.messages.create(fallbacks=fallbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/.venv/lib/python3.12/site-packages/anthropic/_utils/_utils.py", line 294, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+TypeError: Messages.create() got an unexpected keyword argument 'temperature'
+### RUN A' (5.5, temp0)
+Traceback (most recent call last):
+  File "/Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/scripts/run_pilot.py", line 98, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/scripts/run_pilot.py", line 86, in main
+    r = run.run_sequence(
+        ^^^^^^^^^^^^^^^^^
+  File "/Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/src/run.py", line 122, in run_sequence
+    call = fallback.call(messages, model=cond.model,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/src/fallback.py", line 183, in call
+    resp = client.beta.messages.create(fallbacks=fallbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/.venv/lib/python3.12/site-packages/anthropic/_utils/_utils.py", line 294, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+TypeError: Messages.create() got an unexpected keyword argument 'temperature'
+### RUN C (4.8, temp0)
+Traceback (most recent call last):
+  File "/Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/scripts/run_pilot.py", line 98, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/scripts/run_pilot.py", line 86, in main
+    r = run.run_sequence(
+        ^^^^^^^^^^^^^^^^^
+  File "/Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/src/run.py", line 122, in run_sequence
+    call = fallback.call(messages, model=cond.model,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/src/fallback.py", line 177, in call
+    resp = client.messages.create(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/.venv/lib/python3.12/site-packages/anthropic/_utils/_utils.py", line 294, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+TypeError: Messages.create() got an unexpected keyword argument 'temperature'

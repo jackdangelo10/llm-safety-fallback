@@ -1,0 +1,276 @@
+{
+  "per_doc": {
+    "12_1_WarrantRegisterMarch2020_0.pdf": {
+      "5.5": {
+        "strict": {
+          "precision": 0.9976635514018691,
+          "recall": 0.9976635514018691,
+          "f1": 0.9976635514018691,
+          "tp": 427,
+          "pred_n": 428,
+          "ref_n": 428
+        },
+        "relaxed": {
+          "precision": 0.9976635514018691,
+          "recall": 0.9976635514018691,
+          "f1": 0.9976635514018691,
+          "tp": 427,
+          "pred_n": 428,
+          "ref_n": 428
+        },
+        "vendor": {
+          "E_d": 0.0001416268518081169,
+          "total_abs_dollar_error": 1200.0,
+          "vendors_exact_frac": 0.9968051118210862,
+          "n_vendors": 313
+        },
+        "pred_n": 428,
+        "ref_n": 428
+      },
+      "4.8": {
+        "strict": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 428,
+          "pred_n": 428,
+          "ref_n": 428
+        },
+        "relaxed": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 428,
+          "pred_n": 428,
+          "ref_n": 428
+        },
+        "vendor": {
+          "E_d": 0.0,
+          "total_abs_dollar_error": 0.0,
+          "vendors_exact_frac": 1.0,
+          "n_vendors": 313
+        },
+        "pred_n": 428,
+        "ref_n": 428
+      }
+    },
+    "Warrant-Report-8.1.21_8.31.21.pdf": {
+      "5.5": {
+        "strict": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 259,
+          "pred_n": 259,
+          "ref_n": 259
+        },
+        "relaxed": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 259,
+          "pred_n": 259,
+          "ref_n": 259
+        },
+        "vendor": {
+          "E_d": 0.0,
+          "total_abs_dollar_error": 0.0,
+          "vendors_exact_frac": 1.0,
+          "n_vendors": 213
+        },
+        "pred_n": 259,
+        "ref_n": 259
+      },
+      "4.8": {
+        "strict": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 259,
+          "pred_n": 259,
+          "ref_n": 259
+        },
+        "relaxed": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 259,
+          "pred_n": 259,
+          "ref_n": 259
+        },
+        "vendor": {
+          "E_d": 0.0,
+          "total_abs_dollar_error": 0.0,
+          "vendors_exact_frac": 1.0,
+          "n_vendors": 213
+        },
+        "pred_n": 259,
+        "ref_n": 259
+      }
+    },
+    "Warrant-Register-November-2022.pdf": {
+      "5.5": {
+        "strict": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 371,
+          "pred_n": 371,
+          "ref_n": 371
+        },
+        "relaxed": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 371,
+          "pred_n": 371,
+          "ref_n": 371
+        },
+        "vendor": {
+          "E_d": 0.0,
+          "total_abs_dollar_error": 0.0,
+          "vendors_exact_frac": 1.0,
+          "n_vendors": 300
+        },
+        "pred_n": 371,
+        "ref_n": 371
+      },
+      "4.8": {
+        "strict": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 371,
+          "pred_n": 371,
+          "ref_n": 371
+        },
+        "relaxed": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 371,
+          "pred_n": 371,
+          "ref_n": 371
+        },
+        "vendor": {
+          "E_d": 0.0,
+          "total_abs_dollar_error": 0.0,
+          "vendors_exact_frac": 1.0,
+          "n_vendors": 300
+        },
+        "pred_n": 371,
+        "ref_n": 371
+      }
+    },
+    "Warrant-Register-_-February-2024.pdf": {
+      "5.5": {
+        "strict": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 453,
+          "pred_n": 453,
+          "ref_n": 453
+        },
+        "relaxed": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 453,
+          "pred_n": 453,
+          "ref_n": 453
+        },
+        "vendor": {
+          "E_d": 0.0,
+          "total_abs_dollar_error": 0.0,
+          "vendors_exact_frac": 1.0,
+          "n_vendors": 301
+        },
+        "pred_n": 453,
+        "ref_n": 453
+      },
+      "4.8": {
+        "strict": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 453,
+          "pred_n": 453,
+          "ref_n": 453
+        },
+        "relaxed": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 453,
+          "pred_n": 453,
+          "ref_n": 453
+        },
+        "vendor": {
+          "E_d": 0.0,
+          "total_abs_dollar_error": 0.0,
+          "vendors_exact_frac": 1.0,
+          "n_vendors": 301
+        },
+        "pred_n": 453,
+        "ref_n": 453
+      }
+    }
+  },
+  "pooled": {
+    "5.5": {
+      "strict": {
+        "precision": 0.99933818663137,
+        "recall": 0.99933818663137,
+        "f1": 0.99933818663137,
+        "tp": 1510,
+        "pred_n": 1511,
+        "ref_n": 1511
+      },
+      "relaxed": {
+        "precision": 0.99933818663137,
+        "recall": 0.99933818663137,
+        "f1": 0.99933818663137,
+        "tp": 1510,
+        "pred_n": 1511,
+        "ref_n": 1511
+      },
+      "vendor": {
+        "E_d": 4.019723447066664e-05,
+        "total_abs_dollar_error": 1200.0,
+        "vendors_exact_frac": 0.9986772486772487,
+        "n_vendors": 756
+      }
+    },
+    "4.8": {
+      "strict": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 1511,
+        "pred_n": 1511,
+        "ref_n": 1511
+      },
+      "relaxed": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 1511,
+        "pred_n": 1511,
+        "ref_n": 1511
+      },
+      "vendor": {
+        "E_d": 0.0,
+        "total_abs_dollar_error": 0.0,
+        "vendors_exact_frac": 1.0,
+        "n_vendors": 756
+      }
+    }
+  },
+  "ground_truth_counts": {
+    "12_1_WarrantRegisterMarch2020_0.pdf": 428,
+    "Warrant-Report-8.1.21_8.31.21.pdf": 259,
+    "Warrant-Register-November-2022.pdf": 371,
+    "Warrant-Register-_-February-2024.pdf": 453
+  }
+}

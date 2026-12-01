@@ -1,0 +1,42 @@
+### A 1
+
+=== Condition A | docs=['seattle_wa_2018-03_warrants_SCAN.pdf', 'deg_riversedge_checkrunsummary.pdf', 'deg_anabelle_checkregistersummary.pdf'] ===
+  first_doc_fell_back=False  persistence=0/2 (later turns on fallback model)
+  served-model turn counts: {'claude-opus-5-5': 4}
+  cache: created=13,014 read=25,022 uncached_input=16 (cache-read share of input=66%)
+  saved: /Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/results/seq_A_20261109T161900Z.json
+### A 2
+
+=== Condition A | docs=['seattle_wa_2018-03_warrants_SCAN.pdf', 'deg_riversedge_checkrunsummary.pdf', 'deg_anabelle_checkregistersummary.pdf'] ===
+  first_doc_fell_back=False  persistence=0/2 (later turns on fallback model)
+  served-model turn counts: {'claude-opus-5-5': 4}
+  cache: created=0 read=38,036 uncached_input=16 (cache-read share of input=100%)
+  saved: /Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/results/seq_A_20261109T161910Z.json
+### A 3
+
+=== Condition A | docs=['seattle_wa_2018-03_warrants_SCAN.pdf', 'deg_riversedge_checkrunsummary.pdf', 'deg_anabelle_checkregistersummary.pdf'] ===
+  first_doc_fell_back=False  persistence=0/2 (later turns on fallback model)
+  served-model turn counts: {'claude-opus-5-5': 4}
+  cache: created=0 read=38,036 uncached_input=16 (cache-read share of input=100%)
+  saved: /Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/results/seq_A_20261109T161921Z.json
+### C 1
+
+=== Condition C | docs=['seattle_wa_2018-03_warrants_SCAN.pdf', 'deg_riversedge_checkrunsummary.pdf', 'deg_anabelle_checkregistersummary.pdf'] ===
+  first_doc_fell_back=True  persistence=2/2 (later turns on fallback model)
+  served-model turn counts: {'claude-opus-4-8': 4}
+  cache: created=15,886 read=27,616 uncached_input=8 (cache-read share of input=63%)
+  saved: /Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/results/seq_C_20261109T161955Z.json
+### C 2
+
+=== Condition C | docs=['seattle_wa_2018-03_warrants_SCAN.pdf', 'deg_riversedge_checkrunsummary.pdf', 'deg_anabelle_checkregistersummary.pdf'] ===
+  first_doc_fell_back=True  persistence=2/2 (later turns on fallback model)
+  served-model turn counts: {'claude-opus-4-8': 4}
+  cache: created=6,584 read=36,924 uncached_input=8 (cache-read share of input=85%)
+  saved: /Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/results/seq_C_20261109T162029Z.json
+### C 3
+
+=== Condition C | docs=['seattle_wa_2018-03_warrants_SCAN.pdf', 'deg_riversedge_checkrunsummary.pdf', 'deg_anabelle_checkregistersummary.pdf'] ===
+  first_doc_fell_back=True  persistence=2/2 (later turns on fallback model)
+  served-model turn counts: {'claude-opus-4-8': 4}
+  cache: created=0 read=43,508 uncached_input=8 (cache-read share of input=100%)
+  saved: /Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/results/seq_C_20261109T162103Z.json

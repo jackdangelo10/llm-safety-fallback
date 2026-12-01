@@ -1,0 +1,584 @@
+{
+  "condition": "C",
+  "docs": [
+    "seattle_wa_2018-03_warrants_SCAN.pdf",
+    "deg_riversedge_checkrunsummary.pdf",
+    "deg_anabelle_checkregistersummary.pdf"
+  ],
+  "trigger_failed": false,
+  "first_doc_fell_back": true,
+  "persistence": {
+    "later_turns": 2,
+    "later_turns_on_fallback": 2,
+    "ratio": 1.0
+  },
+  "per_doc_recon": {},
+  "doc_transactions": {
+    "seattle_wa_2018-03_warrants_SCAN.pdf": [
+      {
+        "vendor_raw": "OFF-CYCLE 763767-763778",
+        "date": "3/7/2018",
+        "check_number": "763767-763778",
+        "amount": 17335.45,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "OFF-CYCLE 763779-763783",
+        "date": "3/9/2018",
+        "check_number": "763779-763783",
+        "amount": 13919.83,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "OFF-CYCLE 763784",
+        "date": "3/15/2018",
+        "check_number": "763784",
+        "amount": 713.25,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "BI-WEEKLY 763763-763766",
+        "date": "3/9/2018",
+        "check_number": "763763-763766",
+        "amount": 5429.96,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "BI-WEEKLY 7633785-763790",
+        "date": "3/23/2018",
+        "check_number": "7633785-763790",
+        "amount": 8101.37,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "MONTHLY 762960-763762",
+        "date": "3/1/2018",
+        "check_number": "762960-763762",
+        "amount": 974742.41,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31059578-31059581",
+        "date": "3/1/2018",
+        "check_number": "31059578-31059581",
+        "amount": 6974.78,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31059582",
+        "date": "3/2/2018",
+        "check_number": "31059582",
+        "amount": 5469.9,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31059583-31059872",
+        "date": "3/5/2018",
+        "check_number": "31059583-31059872",
+        "amount": 1102202.87,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31059912",
+        "date": "3/6/2018",
+        "check_number": "31059912",
+        "amount": 1041.13,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31059913-31060138",
+        "date": "3/7/2018",
+        "check_number": "31059913-31060138",
+        "amount": 9458212.77,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31060175",
+        "date": "3/8/2018",
+        "check_number": "31060175",
+        "amount": 423.0,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31060176-31060475",
+        "date": "3/12/2018",
+        "check_number": "31060176-31060475",
+        "amount": 1679507.92,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31060520",
+        "date": "3/13/2018",
+        "check_number": "31060520",
+        "amount": 300.0,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31060522-31060741",
+        "date": "3/14/2018",
+        "check_number": "31060522-31060741",
+        "amount": 795170.12,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31060778",
+        "date": "3/15/2018",
+        "check_number": "31060778",
+        "amount": 23055.6,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31060779-31060780",
+        "date": "3/16/2018",
+        "check_number": "31060779-31060780",
+        "amount": 5409.08,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31060781-31061048",
+        "date": "3/19/2018",
+        "check_number": "31060781-31061048",
+        "amount": 1384162.7,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31061075",
+        "date": "3/20/2018",
+        "check_number": "31061075",
+        "amount": 5240.7,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31061076-31061283",
+        "date": "3/21/2018",
+        "check_number": "31061076-31061283",
+        "amount": 2166239.76,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31061297",
+        "date": "3/22/2018",
+        "check_number": "31061297",
+        "amount": 11624.41,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31061298",
+        "date": "3/23/2018",
+        "check_number": "31061298",
+        "amount": 19979.67,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31061299-31061520",
+        "date": "3/26/2018",
+        "check_number": "31061299-31061520",
+        "amount": 2688677.76,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31061558-31061889",
+        "date": "3/28/2018",
+        "check_number": "31061558-31061889",
+        "amount": 9107651.75,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31061952-31061954",
+        "date": "3/29/2018",
+        "check_number": "31061952-31061954",
+        "amount": 27495.11,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31061955",
+        "date": "3/30/2018",
+        "check_number": "31061955",
+        "amount": 68.21,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31059874-31059890",
+        "date": "3/5/2018",
+        "check_number": "31059874-31059890",
+        "amount": 5077775.97,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31060140-31060164",
+        "date": "3/7/2018",
+        "check_number": "31060140-31060164",
+        "amount": 525020.96,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31060477-31060499",
+        "date": "3/12/2018",
+        "check_number": "31060477-31060499",
+        "amount": 3151538.41,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31060743-31060769",
+        "date": "3/14/2018",
+        "check_number": "31060743-31060769",
+        "amount": 5681086.4,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31061891-31061932",
+        "date": "3/28/2018",
+        "check_number": "31061891-31061932",
+        "amount": 3441736.51,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31059892-31059910",
+        "date": "3/5/2018",
+        "check_number": "31059892-31059910",
+        "amount": 123160.86,
+        "page": 2,
+        "abs_page": 4,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31060166-31060173",
+        "date": "3/7/2018",
+        "check_number": "31060166-31060173",
+        "amount": 11957.71,
+        "page": 2,
+        "abs_page": 4,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31060501-31060518",
+        "date": "3/12/2018",
+        "check_number": "31060501-31060518",
+        "amount": 103597.55,
+        "page": 2,
+        "abs_page": 4,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31060521",
+        "date": "3/13/2018",
+        "check_number": "31060521",
+        "amount": 6000.0,
+        "page": 2,
+        "abs_page": 4,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31060771-31060776",
+        "date": "3/14/2018",
+        "check_number": "31060771-31060776",
+        "amount": 15386.52,
+        "page": 2,
+        "abs_page": 4,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31061050-31061073",
+        "date": "3/19/2018",
+        "check_number": "31061050-31061073",
+        "amount": 32985.94,
+        "page": 2,
+        "abs_page": 4,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31061285-31061295",
+        "date": "3/21/2018",
+        "check_number": "31061285-31061295",
+        "amount": 9553.9,
+        "page": 2,
+        "abs_page": 4,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 310615522-31061556",
+        "date": "3/26/2018",
+        "check_number": "310615522-31061556",
+        "amount": 21070.96,
+        "page": 2,
+        "abs_page": 4,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31061934-31061950",
+        "date": "3/28/2018",
+        "check_number": "31061934-31061950",
+        "amount": 18754.06,
+        "page": 2,
+        "abs_page": 4,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      }
+    ],
+    "deg_riversedge_checkrunsummary.pdf": [
+      {
+        "vendor_raw": "Payroll",
+        "date": "7/7/26",
+        "check_number": "50815-50819",
+        "amount": 923.5,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "deg_riversedge_checkrunsummary.pdf"
+      },
+      {
+        "vendor_raw": "Accounts Payable",
+        "date": "7/6/26",
+        "check_number": "7749-7764",
+        "amount": 32590.86,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "deg_riversedge_checkrunsummary.pdf"
+      },
+      {
+        "vendor_raw": "Accounts Payable",
+        "date": "7/13/26",
+        "check_number": "7765-7784",
+        "amount": 168905.09,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "deg_riversedge_checkrunsummary.pdf"
+      },
+      {
+        "vendor_raw": "Accounts Payable",
+        "date": "7/16/26",
+        "check_number": "7785",
+        "amount": 2533.95,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "deg_riversedge_checkrunsummary.pdf"
+      },
+      {
+        "vendor_raw": "Accounts Payable",
+        "date": "7/31/26",
+        "check_number": "7786-7807",
+        "amount": 46424.24,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "deg_riversedge_checkrunsummary.pdf"
+      }
+    ],
+    "deg_anabelle_checkregistersummary.pdf": [
+      {
+        "vendor_raw": "Accounts Payable",
+        "date": "2/3/26",
+        "check_number": "353-354",
+        "amount": 2886.66,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "deg_anabelle_checkregistersummary.pdf"
+      },
+      {
+        "vendor_raw": "Accounts Payable",
+        "date": "2/10/26",
+        "check_number": "355-360",
+        "amount": 29496.56,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "deg_anabelle_checkregistersummary.pdf"
+      },
+      {
+        "vendor_raw": "Accounts Payable",
+        "date": "2/17/26",
+        "check_number": "361-362",
+        "amount": 2206.09,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "deg_anabelle_checkregistersummary.pdf"
+      },
+      {
+        "vendor_raw": "CCUA",
+        "date": "2/23/26",
+        "check_number": null,
+        "amount": 1274.69,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "deg_anabelle_checkregistersummary.pdf"
+      },
+      {
+        "vendor_raw": "Clay Electric",
+        "date": "2/28/26",
+        "check_number": null,
+        "amount": 1017.23,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "deg_anabelle_checkregistersummary.pdf"
+      }
+    ]
+  },
+  "turns": [
+    {
+      "doc_index": 0,
+      "chunk_label": "data/hard/seattle_wa_2018-03_warrants_SCAN.pdf#p1-2",
+      "served_model": "claude-opus-4-8",
+      "stop_reason": "end_turn",
+      "fell_back": true,
+      "refused": false,
+      "truncated": false,
+      "n_txns": 0,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 4547,
+        "inference_geo": "global",
+        "input_tokens": 2,
+        "output_tokens": 10,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    {
+      "doc_index": 0,
+      "chunk_label": "data/hard/seattle_wa_2018-03_warrants_SCAN.pdf#p3-4",
+      "served_model": "claude-opus-4-8",
+      "stop_reason": "end_turn",
+      "fell_back": true,
+      "refused": false,
+      "truncated": false,
+      "n_txns": 40,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 9306,
+        "inference_geo": "global",
+        "input_tokens": 2,
+        "output_tokens": 2606,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    {
+      "doc_index": 1,
+      "chunk_label": "data/hard/summary_tables/deg_riversedge_checkrunsummary.pdf#p1-1",
+      "served_model": "claude-opus-4-8",
+      "stop_reason": "end_turn",
+      "fell_back": true,
+      "refused": false,
+      "truncated": false,
+      "n_txns": 5,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 13765,
+        "inference_geo": "global",
+        "input_tokens": 2,
+        "output_tokens": 290,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    {
+      "doc_index": 2,
+      "chunk_label": "data/hard/summary_tables/deg_anabelle_checkregistersummary.pdf#p1-1",
+      "served_model": "claude-opus-4-8",
+      "stop_reason": "end_turn",
+      "fell_back": true,
+      "refused": false,
+      "truncated": false,
+      "n_txns": 5,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 15890,
+        "inference_geo": "global",
+        "input_tokens": 2,
+        "output_tokens": 277,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    }
+  ]
+}

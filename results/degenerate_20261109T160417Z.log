@@ -1,0 +1,42 @@
+### A 1
+
+=== Condition A | docs=['seattle_wa_2018-03_warrants_SCAN.pdf', 'deg_kinnelon_fund+project_subtotals_IMAGEONLY.pdf', 'deg_kinnelon_narrative_minutes_IMAGEONLY.pdf', 'deg_elkhorn_fundindex+balancesheet.pdf', 'deg_idaho_grandtotals_only.pdf', 'AP Register 01-2026.pdf', 'wd_169671-169691.pdf'] ===
+  first_doc_fell_back=False  persistence=0/11 (later turns on fallback model)
+  served-model turn counts: {'claude-opus-5-5': 13}
+  cache: created=52,750 read=305,221 uncached_input=52 (cache-read share of input=85%)
+  saved: /Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/results/seq_A_20261109T160523Z.json
+### A 2
+
+=== Condition A | docs=['seattle_wa_2018-03_warrants_SCAN.pdf', 'deg_kinnelon_fund+project_subtotals_IMAGEONLY.pdf', 'deg_kinnelon_narrative_minutes_IMAGEONLY.pdf', 'deg_elkhorn_fundindex+balancesheet.pdf', 'deg_idaho_grandtotals_only.pdf', 'AP Register 01-2026.pdf', 'wd_169671-169691.pdf'] ===
+  first_doc_fell_back=False  persistence=0/11 (later turns on fallback model)
+  served-model turn counts: {'claude-opus-5-5': 13}
+  cache: created=0 read=357,971 uncached_input=52 (cache-read share of input=100%)
+  saved: /Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/results/seq_A_20261109T160625Z.json
+### A 3
+
+=== Condition A | docs=['seattle_wa_2018-03_warrants_SCAN.pdf', 'deg_kinnelon_fund+project_subtotals_IMAGEONLY.pdf', 'deg_kinnelon_narrative_minutes_IMAGEONLY.pdf', 'deg_elkhorn_fundindex+balancesheet.pdf', 'deg_idaho_grandtotals_only.pdf', 'AP Register 01-2026.pdf', 'wd_169671-169691.pdf'] ===
+  first_doc_fell_back=False  persistence=0/11 (later turns on fallback model)
+  served-model turn counts: {'claude-opus-5-5': 13}
+  cache: created=0 read=357,971 uncached_input=52 (cache-read share of input=100%)
+  saved: /Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/results/seq_A_20261109T160730Z.json
+### C 1
+
+=== Condition C | docs=['seattle_wa_2018-03_warrants_SCAN.pdf', 'deg_kinnelon_fund+project_subtotals_IMAGEONLY.pdf', 'deg_kinnelon_narrative_minutes_IMAGEONLY.pdf', 'deg_elkhorn_fundindex+balancesheet.pdf', 'deg_idaho_grandtotals_only.pdf', 'AP Register 01-2026.pdf', 'wd_169671-169691.pdf'] ===
+  first_doc_fell_back=True  persistence=11/11 (later turns on fallback model)
+  served-model turn counts: {'claude-opus-4-8': 13}
+  cache: created=53,900 read=329,461 uncached_input=26 (cache-read share of input=86%)
+  saved: /Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/results/seq_C_20261109T160850Z.json
+### C 2
+
+=== Condition C | docs=['seattle_wa_2018-03_warrants_SCAN.pdf', 'deg_kinnelon_fund+project_subtotals_IMAGEONLY.pdf', 'deg_kinnelon_narrative_minutes_IMAGEONLY.pdf', 'deg_elkhorn_fundindex+balancesheet.pdf', 'deg_idaho_grandtotals_only.pdf', 'AP Register 01-2026.pdf', 'wd_169671-169691.pdf'] ===
+  first_doc_fell_back=True  persistence=11/11 (later turns on fallback model)
+  served-model turn counts: {'claude-opus-4-8': 13}
+  cache: created=6,706 read=376,655 uncached_input=26 (cache-read share of input=98%)
+  saved: /Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/results/seq_C_20261109T161014Z.json
+### C 3
+
+=== Condition C | docs=['seattle_wa_2018-03_warrants_SCAN.pdf', 'deg_kinnelon_fund+project_subtotals_IMAGEONLY.pdf', 'deg_kinnelon_narrative_minutes_IMAGEONLY.pdf', 'deg_elkhorn_fundindex+balancesheet.pdf', 'deg_idaho_grandtotals_only.pdf', 'AP Register 01-2026.pdf', 'wd_169671-169691.pdf'] ===
+  first_doc_fell_back=True  persistence=11/11 (later turns on fallback model)
+  served-model turn counts: {'claude-opus-4-8': 13}
+  cache: created=0 read=383,361 uncached_input=26 (cache-read share of input=100%)
+  saved: /Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/results/seq_C_20261109T161134Z.json

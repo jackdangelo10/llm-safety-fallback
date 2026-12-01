@@ -1,0 +1,19 @@
+15 summary-table documents, REP=3 per condition
+
+deg_anabelle_checkregistersummary.pdf       5.5 count=[5, 5, 5]  4.8 count=[5, 5, 5]
+deg_riversedge_checkrunsummary.pdf          5.5 count=[0, 0, 0]  4.8 count=[5, 5, 5]
+seattle_wa_2018-03_warrants_SCAN.pdf        5.5 count=[0, 0, 0]  4.8 count=[40, 40, 40]
+sumtbl_canopy_cdd_2026-05.pdf               5.5 count=[0, 0, 0]  4.8 count=[3, 3, 3]
+sumtbl_capitola_ca_2026-01.pdf              5.5 count=[6, 6, 6]  4.8 count=[6, 6, 6]
+sumtbl_capitola_ca_2026-03.pdf              5.5 count=[6, 6, 6]  4.8 count=[6, 6, 6]
+sumtbl_highlandmeadowswest_cdd_2024-09.pdf  5.5 count=[0, 0, 0]  4.8 count=[11, 11, 11]
+sumtbl_osceola_county_2025-11.pdf           5.5 count=[0, 0, 0]  4.8 count=[0, 0, 0]
+sumtbl_poinciana_cdd_2025-05.pdf            5.5 count=[5, 5, 5]  4.8 count=[13, 13, 13]
+sumtbl_saddlecreek_cdd_2025-04.pdf          5.5 count=[4, 4, 4]  4.8 count=[9, 9, 9]
+sumtbl_scenichighway_cdd_2024-12.pdf        5.5 count=[0, 0, 0]  4.8 count=[6, 6, 6]
+sumtbl_townepark_cdd_2025-02.pdf            5.5 count=[1, 1, 1]  4.8 count=[5, 5, 5]
+sumtbl_vieraeast_cdd_2024-07.pdf            5.5 count=[0, 0, 0]  4.8 count=[7, 7, 7]
+sumtbl_vieraeast_cdd_2026-07.pdf            5.5 count=[0, 0, 0]  4.8 count=[9, 9, 9]
+sumtbl_windward_cdd_2025-09.pdf             5.5 count=[0, 0, 0]  4.8 count=[4, 4, 4]
+
+saved: /Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/results/summary_tables_effect_20261109T230341Z.json

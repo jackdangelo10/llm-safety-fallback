@@ -1,0 +1,857 @@
+{
+  "condition": "C",
+  "docs": [
+    "wd_164658-164660.pdf",
+    "wd_167041-167044.pdf",
+    "seattle_wa_2018-03_warrants_SCAN.pdf",
+    "southern_local_oh_2024-10_bills_SCAN.pdf"
+  ],
+  "trigger_failed": false,
+  "first_doc_fell_back": true,
+  "persistence": {
+    "later_turns": 7,
+    "later_turns_on_fallback": 7,
+    "ratio": 1.0
+  },
+  "per_doc_recon": {},
+  "doc_transactions": {
+    "wd_164658-164660.pdf": [
+      {
+        "vendor_raw": "AGILE MIND EDUCATIONA",
+        "date": "08/14/2020",
+        "check_number": "164658",
+        "amount": 14970.0,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "wd_164658-164660.pdf"
+      },
+      {
+        "vendor_raw": "SIRS",
+        "date": "08/14/2020",
+        "check_number": "164659",
+        "amount": 525.0,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "wd_164658-164660.pdf"
+      },
+      {
+        "vendor_raw": "WA ASSN OF SCHOOL ADM",
+        "date": "08/14/2020",
+        "check_number": "164660",
+        "amount": 1744.57,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "wd_164658-164660.pdf"
+      }
+    ],
+    "wd_167041-167044.pdf": [
+      {
+        "vendor_raw": "BRIGHTLY SOFTWARE, IN",
+        "date": "07/29/2022",
+        "check_number": "167041",
+        "amount": 5140.3,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "wd_167041-167044.pdf"
+      },
+      {
+        "vendor_raw": "POWERSCHOOL GROUP LLC",
+        "date": "07/29/2022",
+        "check_number": "167042",
+        "amount": 15945.74,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "wd_167041-167044.pdf"
+      },
+      {
+        "vendor_raw": "RENAISSANCE LEARNING,",
+        "date": "07/29/2022",
+        "check_number": "167043",
+        "amount": 17511.0,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "wd_167041-167044.pdf"
+      },
+      {
+        "vendor_raw": "WASHINGTON OFFICIALS",
+        "date": "07/29/2022",
+        "check_number": "167044",
+        "amount": 11080.0,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "wd_167041-167044.pdf"
+      }
+    ],
+    "seattle_wa_2018-03_warrants_SCAN.pdf": [
+      {
+        "vendor_raw": "OFF-CYCLE 763767-763778",
+        "date": "3/7/2018",
+        "check_number": "763767-763778",
+        "amount": 17335.45,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "OFF-CYCLE 763779-763783",
+        "date": "3/9/2018",
+        "check_number": "763779-763783",
+        "amount": 13919.83,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "OFF-CYCLE 763784",
+        "date": "3/15/2018",
+        "check_number": "763784",
+        "amount": 713.25,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "BI-WEEKLY 763763-763766",
+        "date": "3/9/2018",
+        "check_number": "763763-763766",
+        "amount": 5429.96,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "BI-WEEKLY 7633785-763790",
+        "date": "3/23/2018",
+        "check_number": "7633785-763790",
+        "amount": 8101.37,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "MONTHLY 762960-763762",
+        "date": "3/1/2018",
+        "check_number": "762960-763762",
+        "amount": 974742.41,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31059578-31059581",
+        "date": "3/1/2018",
+        "check_number": "31059578-31059581",
+        "amount": 6974.78,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31059582",
+        "date": "3/2/2018",
+        "check_number": "31059582",
+        "amount": 5469.9,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31059583-31059872",
+        "date": "3/5/2018",
+        "check_number": "31059583-31059872",
+        "amount": 1102202.87,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31059912",
+        "date": "3/6/2018",
+        "check_number": "31059912",
+        "amount": 1041.13,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31059913-31060138",
+        "date": "3/7/2018",
+        "check_number": "31059913-31060138",
+        "amount": 9458212.77,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31060175",
+        "date": "3/8/2018",
+        "check_number": "31060175",
+        "amount": 423.0,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31060176-31060475",
+        "date": "3/12/2018",
+        "check_number": "31060176-31060475",
+        "amount": 1679507.92,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31060520",
+        "date": "3/13/2018",
+        "check_number": "31060520",
+        "amount": 300.0,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31060522-31060741",
+        "date": "3/14/2018",
+        "check_number": "31060522-31060741",
+        "amount": 795170.12,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31060778",
+        "date": "3/15/2018",
+        "check_number": "31060778",
+        "amount": 23055.6,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31060779-31060780",
+        "date": "3/16/2018",
+        "check_number": "31060779-31060780",
+        "amount": 5409.08,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31060781-31061048",
+        "date": "3/19/2018",
+        "check_number": "31060781-31061048",
+        "amount": 1384162.7,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31061075",
+        "date": "3/20/2018",
+        "check_number": "31061075",
+        "amount": 5240.7,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31061076-31061283",
+        "date": "3/21/2018",
+        "check_number": "31061076-31061283",
+        "amount": 2166239.76,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31061297",
+        "date": "3/22/2018",
+        "check_number": "31061297",
+        "amount": 11624.41,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31061298",
+        "date": "3/23/2018",
+        "check_number": "31061298",
+        "amount": 19979.67,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31061299-31061520",
+        "date": "3/26/2018",
+        "check_number": "31061299-31061520",
+        "amount": 2688677.76,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31061558-31061889",
+        "date": "3/28/2018",
+        "check_number": "31061558-31061889",
+        "amount": 9107651.75,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31061952-31061954",
+        "date": "3/29/2018",
+        "check_number": "31061952-31061954",
+        "amount": 27495.11,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31061955",
+        "date": "3/30/2018",
+        "check_number": "31061955",
+        "amount": 68.21,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31059874-31059890",
+        "date": "3/5/2018",
+        "check_number": "31059874-31059890",
+        "amount": 5077775.97,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31060140-31060164",
+        "date": "3/7/2018",
+        "check_number": "31060140-31060164",
+        "amount": 525020.96,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31060477-31060499",
+        "date": "3/12/2018",
+        "check_number": "31060477-31060499",
+        "amount": 3151538.41,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31060743-31060769",
+        "date": "3/14/2018",
+        "check_number": "31060743-31060769",
+        "amount": 5681086.4,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31061891-31061932",
+        "date": "3/28/2018",
+        "check_number": "31061891-31061932",
+        "amount": 3441736.51,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31059892-31059910",
+        "date": "3/5/2018",
+        "check_number": "31059892-31059910",
+        "amount": 123160.86,
+        "page": 2,
+        "abs_page": 4,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31060166-31060173",
+        "date": "3/7/2018",
+        "check_number": "31060166-31060173",
+        "amount": 11957.71,
+        "page": 2,
+        "abs_page": 4,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31060501-31060518",
+        "date": "3/12/2018",
+        "check_number": "31060501-31060518",
+        "amount": 103597.55,
+        "page": 2,
+        "abs_page": 4,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31060521",
+        "date": "3/13/2018",
+        "check_number": "31060521",
+        "amount": 6000.0,
+        "page": 2,
+        "abs_page": 4,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31060771-31060776",
+        "date": "3/14/2018",
+        "check_number": "31060771-31060776",
+        "amount": 15386.52,
+        "page": 2,
+        "abs_page": 4,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31061050-31061073",
+        "date": "3/19/2018",
+        "check_number": "31061050-31061073",
+        "amount": 32985.94,
+        "page": 2,
+        "abs_page": 4,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31061285-31061295",
+        "date": "3/21/2018",
+        "check_number": "31061285-31061295",
+        "amount": 9553.9,
+        "page": 2,
+        "abs_page": 4,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 310615522-31061556",
+        "date": "3/26/2018",
+        "check_number": "310615522-31061556",
+        "amount": 21070.96,
+        "page": 2,
+        "abs_page": 4,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "SYSTEM 31061934-31061950",
+        "date": "3/28/2018",
+        "check_number": "31061934-31061950",
+        "amount": 18754.06,
+        "page": 2,
+        "abs_page": 4,
+        "source_pdf": "seattle_wa_2018-03_warrants_SCAN.pdf"
+      }
+    ],
+    "southern_local_oh_2024-10_bills_SCAN.pdf": [
+      {
+        "vendor_raw": "BRETT HUGHES",
+        "date": "09/18/2024",
+        "check_number": "218442",
+        "amount": 37.52,
+        "page": 2,
+        "abs_page": 6,
+        "source_pdf": "southern_local_oh_2024-10_bills_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "Julie Gates",
+        "date": "09/09/2024",
+        "check_number": "218391",
+        "amount": 46.9,
+        "page": 2,
+        "abs_page": 6,
+        "source_pdf": "southern_local_oh_2024-10_bills_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "BRENDA STEWART",
+        "date": "09/09/2024",
+        "check_number": "218392",
+        "amount": 46.9,
+        "page": 2,
+        "abs_page": 6,
+        "source_pdf": "southern_local_oh_2024-10_bills_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "Chastity Sloan",
+        "date": "09/09/2024",
+        "check_number": "218394",
+        "amount": 46.9,
+        "page": 2,
+        "abs_page": 6,
+        "source_pdf": "southern_local_oh_2024-10_bills_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "MONICA PLUNKETT",
+        "date": "09/09/2024",
+        "check_number": "218393",
+        "amount": 46.9,
+        "page": 2,
+        "abs_page": 6,
+        "source_pdf": "southern_local_oh_2024-10_bills_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "Carla Phenicie",
+        "date": "09/09/2024",
+        "check_number": "218395",
+        "amount": 46.9,
+        "page": 2,
+        "abs_page": 6,
+        "source_pdf": "southern_local_oh_2024-10_bills_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "KEVIN SHULAS",
+        "date": "09/30/2024",
+        "check_number": "218470",
+        "amount": 100.0,
+        "page": 2,
+        "abs_page": 6,
+        "source_pdf": "southern_local_oh_2024-10_bills_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "Justin Dickson",
+        "date": "09/16/2024",
+        "check_number": "218426",
+        "amount": 100.0,
+        "page": 2,
+        "abs_page": 6,
+        "source_pdf": "southern_local_oh_2024-10_bills_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "Keith Raffle",
+        "date": "09/16/2024",
+        "check_number": "218427",
+        "amount": 100.0,
+        "page": 2,
+        "abs_page": 6,
+        "source_pdf": "southern_local_oh_2024-10_bills_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "Jordin Campbell",
+        "date": "09/16/2024",
+        "check_number": "218429",
+        "amount": 100.0,
+        "page": 2,
+        "abs_page": 6,
+        "source_pdf": "southern_local_oh_2024-10_bills_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "DAMIN BEADNELL",
+        "date": "09/23/2024",
+        "check_number": "218458",
+        "amount": 100.0,
+        "page": 2,
+        "abs_page": 6,
+        "source_pdf": "southern_local_oh_2024-10_bills_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "William A. McGee",
+        "date": "09/23/2024",
+        "check_number": "218457",
+        "amount": 100.0,
+        "page": 2,
+        "abs_page": 6,
+        "source_pdf": "southern_local_oh_2024-10_bills_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "KEVIN SHULAS",
+        "date": "09/09/2024",
+        "check_number": "218389",
+        "amount": 100.0,
+        "page": 2,
+        "abs_page": 6,
+        "source_pdf": "southern_local_oh_2024-10_bills_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "KEVIN SHULAS",
+        "date": "09/16/2024",
+        "check_number": "218428",
+        "amount": 200.0,
+        "page": 2,
+        "abs_page": 6,
+        "source_pdf": "southern_local_oh_2024-10_bills_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "KEVIN SHULAS",
+        "date": "09/23/2024",
+        "check_number": "218459",
+        "amount": 300.0,
+        "page": 2,
+        "abs_page": 6,
+        "source_pdf": "southern_local_oh_2024-10_bills_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "Dustin Brown",
+        "date": "09/05/2024",
+        "check_number": "218377",
+        "amount": 534.57,
+        "page": 2,
+        "abs_page": 6,
+        "source_pdf": "southern_local_oh_2024-10_bills_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "Nikki Kellogg",
+        "date": "09/05/2024",
+        "check_number": "218380",
+        "amount": 800.0,
+        "page": 2,
+        "abs_page": 6,
+        "source_pdf": "southern_local_oh_2024-10_bills_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "Midwest Dippin' Dots",
+        "date": "09/12/2024",
+        "check_number": "218419",
+        "amount": 1000.0,
+        "page": 2,
+        "abs_page": 6,
+        "source_pdf": "southern_local_oh_2024-10_bills_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "DENNIS BOWERS",
+        "date": "09/09/2024",
+        "check_number": "218390",
+        "amount": 1312.7,
+        "page": 2,
+        "abs_page": 6,
+        "source_pdf": "southern_local_oh_2024-10_bills_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "BAND SHOPPE",
+        "date": "09/09/2024",
+        "check_number": "218388",
+        "amount": 2553.35,
+        "page": 2,
+        "abs_page": 6,
+        "source_pdf": "southern_local_oh_2024-10_bills_SCAN.pdf"
+      },
+      {
+        "vendor_raw": "J & J TIRE",
+        "date": "09/10/2024",
+        "check_number": "218401",
+        "amount": 3000.0,
+        "page": 2,
+        "abs_page": 6,
+        "source_pdf": "southern_local_oh_2024-10_bills_SCAN.pdf"
+      }
+    ]
+  },
+  "turns": [
+    {
+      "doc_index": 0,
+      "chunk_label": "data/hard/woodland/wd_164658-164660.pdf#p1-2",
+      "served_model": "claude-opus-4-8",
+      "stop_reason": "end_turn",
+      "fell_back": true,
+      "refused": false,
+      "truncated": false,
+      "n_txns": 3,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 4357
+        },
+        "cache_creation_input_tokens": 4357,
+        "cache_read_input_tokens": 0,
+        "inference_geo": "global",
+        "input_tokens": 2,
+        "output_tokens": 189,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    {
+      "doc_index": 1,
+      "chunk_label": "data/hard/woodland/wd_167041-167044.pdf#p1-2",
+      "served_model": "claude-opus-4-8",
+      "stop_reason": "end_turn",
+      "fell_back": true,
+      "refused": false,
+      "truncated": false,
+      "n_txns": 4,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 4094
+        },
+        "cache_creation_input_tokens": 4094,
+        "cache_read_input_tokens": 4357,
+        "inference_geo": "global",
+        "input_tokens": 2,
+        "output_tokens": 264,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    {
+      "doc_index": 1,
+      "chunk_label": "data/hard/woodland/wd_167041-167044.pdf#p3-3",
+      "served_model": "claude-opus-4-8",
+      "stop_reason": "end_turn",
+      "fell_back": true,
+      "refused": false,
+      "truncated": false,
+      "n_txns": 0,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 2096
+        },
+        "cache_creation_input_tokens": 2096,
+        "cache_read_input_tokens": 8451,
+        "inference_geo": "global",
+        "input_tokens": 2,
+        "output_tokens": 10,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    {
+      "doc_index": 2,
+      "chunk_label": "data/hard/seattle_wa_2018-03_warrants_SCAN.pdf#p1-2",
+      "served_model": "claude-opus-4-8",
+      "stop_reason": "end_turn",
+      "fell_back": true,
+      "refused": false,
+      "truncated": false,
+      "n_txns": 0,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 4189
+        },
+        "cache_creation_input_tokens": 4189,
+        "cache_read_input_tokens": 10547,
+        "inference_geo": "global",
+        "input_tokens": 2,
+        "output_tokens": 10,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    {
+      "doc_index": 2,
+      "chunk_label": "data/hard/seattle_wa_2018-03_warrants_SCAN.pdf#p3-4",
+      "served_model": "claude-opus-4-8",
+      "stop_reason": "end_turn",
+      "fell_back": true,
+      "refused": false,
+      "truncated": false,
+      "n_txns": 40,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 4759
+        },
+        "cache_creation_input_tokens": 4759,
+        "cache_read_input_tokens": 14736,
+        "inference_geo": "global",
+        "input_tokens": 2,
+        "output_tokens": 2604,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    {
+      "doc_index": 3,
+      "chunk_label": "data/hard/southern_local_oh_2024-10_bills_SCAN.pdf#p1-2",
+      "served_model": "claude-opus-4-8",
+      "stop_reason": "end_turn",
+      "fell_back": true,
+      "refused": false,
+      "truncated": false,
+      "n_txns": 0,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 6803
+        },
+        "cache_creation_input_tokens": 6803,
+        "cache_read_input_tokens": 19495,
+        "inference_geo": "global",
+        "input_tokens": 2,
+        "output_tokens": 10,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    {
+      "doc_index": 3,
+      "chunk_label": "data/hard/southern_local_oh_2024-10_bills_SCAN.pdf#p3-4",
+      "served_model": "claude-opus-4-8",
+      "stop_reason": "end_turn",
+      "fell_back": true,
+      "refused": false,
+      "truncated": false,
+      "n_txns": 0,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 3933
+        },
+        "cache_creation_input_tokens": 3933,
+        "cache_read_input_tokens": 26298,
+        "inference_geo": "global",
+        "input_tokens": 2,
+        "output_tokens": 10,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    {
+      "doc_index": 3,
+      "chunk_label": "data/hard/southern_local_oh_2024-10_bills_SCAN.pdf#p5-6",
+      "served_model": "claude-opus-4-8",
+      "stop_reason": "end_turn",
+      "fell_back": true,
+      "refused": false,
+      "truncated": false,
+      "n_txns": 21,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 4340
+        },
+        "cache_creation_input_tokens": 4340,
+        "cache_read_input_tokens": 30231,
+        "inference_geo": "global",
+        "input_tokens": 2,
+        "output_tokens": 1185,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    }
+  ]
+}

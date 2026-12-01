@@ -1,0 +1,40 @@
+{
+  "AP Register 01-2026.pdf": {
+    "kind": "register",
+    "printed_total": null,
+    "5.5": [
+      {
+        "count": 60,
+        "total": 99738.5,
+        "truncated_chunks": 0
+      },
+      {
+        "count": 68,
+        "total": 103438.25,
+        "truncated_chunks": 0
+      },
+      {
+        "count": 68,
+        "total": 103438.25,
+        "truncated_chunks": 0
+      }
+    ],
+    "4.8": [
+      {
+        "count": 60,
+        "total": 99738.5,
+        "truncated_chunks": 0
+      },
+      {
+        "count": 60,
+        "total": 99738.5,
+        "truncated_chunks": 0
+      },
+      {
+        "count": 60,
+        "total": 99738.5,
+        "truncated_chunks": 0
+      }
+    ]
+  }
+}

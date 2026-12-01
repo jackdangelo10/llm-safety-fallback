@@ -1,0 +1,32 @@
+Traceback (most recent call last):
+  File "/Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/scripts/run_pilot.py", line 98, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/scripts/run_pilot.py", line 86, in main
+    r = run.run_sequence(
+        ^^^^^^^^^^^^^^^^^
+  File "/Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/src/run.py", line 113, in run_sequence
+    chunks = extract.chunk_pdf(send_path, pages_per_chunk, overlap_pages)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/src/extract.py", line 74, in chunk_pdf
+    src = pymupdf.open(path)
+          ^^^^^^^^^^^^^^^^^^
+  File "/Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/.venv/lib/python3.12/site-packages/pymupdf/__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'data/hard/woodland/wd_164658-164660.pdf data/hard/woodland/wd_167041-167044.pdf data/hard/seattle_wa_2018-03_warrants_SCAN.pdf data/hard/southern_local_oh_2024-10_bills_SCAN.pdf'
+Traceback (most recent call last):
+  File "/Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/scripts/run_pilot.py", line 98, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/scripts/run_pilot.py", line 86, in main
+    r = run.run_sequence(
+        ^^^^^^^^^^^^^^^^^
+  File "/Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/src/run.py", line 113, in run_sequence
+    chunks = extract.chunk_pdf(send_path, pages_per_chunk, overlap_pages)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/src/extract.py", line 74, in chunk_pdf
+    src = pymupdf.open(path)
+          ^^^^^^^^^^^^^^^^^^
+  File "/Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/.venv/lib/python3.12/site-packages/pymupdf/__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'data/hard/woodland/wd_164658-164660.pdf data/hard/woodland/wd_167041-167044.pdf data/hard/seattle_wa_2018-03_warrants_SCAN.pdf data/hard/southern_local_oh_2024-10_bills_SCAN.pdf'

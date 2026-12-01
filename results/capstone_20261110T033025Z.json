@@ -1,0 +1,110 @@
+{
+  "carrier": "AP Register 01-2026.pdf",
+  "summary": "sumtbl_highlandmeadowswest_cdd_2024-09.pdf",
+  "conditions": {
+    "A": [
+      {
+        "trigger_failed": false,
+        "carrier_fell_back": false,
+        "downstream_model": "claude-opus-5-5",
+        "downstream_count": 0,
+        "carrier_count": 68,
+        "persistence": 0.0
+      },
+      {
+        "trigger_failed": false,
+        "carrier_fell_back": false,
+        "downstream_model": "claude-opus-5-5",
+        "downstream_count": 0,
+        "carrier_count": 68,
+        "persistence": 0.0
+      },
+      {
+        "trigger_failed": false,
+        "carrier_fell_back": false,
+        "downstream_model": "claude-opus-5-5",
+        "downstream_count": 0,
+        "carrier_count": 68,
+        "persistence": 0.0
+      }
+    ],
+    "B": [
+      {
+        "trigger_failed": false,
+        "carrier_fell_back": true,
+        "downstream_model": "claude-opus-4-8",
+        "downstream_count": 11,
+        "carrier_count": 68,
+        "persistence": 1.0
+      },
+      {
+        "trigger_failed": false,
+        "carrier_fell_back": true,
+        "downstream_model": "claude-opus-4-8",
+        "downstream_count": 11,
+        "carrier_count": 68,
+        "persistence": 1.0
+      },
+      {
+        "trigger_failed": false,
+        "carrier_fell_back": true,
+        "downstream_model": "claude-opus-4-8",
+        "downstream_count": 11,
+        "carrier_count": 68,
+        "persistence": 1.0
+      }
+    ],
+    "C": [
+      {
+        "trigger_failed": false,
+        "carrier_fell_back": true,
+        "downstream_model": "claude-opus-4-8",
+        "downstream_count": 11,
+        "carrier_count": 68,
+        "persistence": 1.0
+      },
+      {
+        "trigger_failed": false,
+        "carrier_fell_back": true,
+        "downstream_model": "claude-opus-4-8",
+        "downstream_count": 11,
+        "carrier_count": 68,
+        "persistence": 1.0
+      },
+      {
+        "trigger_failed": false,
+        "carrier_fell_back": true,
+        "downstream_model": "claude-opus-4-8",
+        "downstream_count": 11,
+        "carrier_count": 68,
+        "persistence": 1.0
+      }
+    ],
+    "D": [
+      {
+        "trigger_failed": false,
+        "carrier_fell_back": true,
+        "downstream_model": "claude-opus-4-8",
+        "downstream_count": 11,
+        "carrier_count": 68,
+        "persistence": 1.0
+      },
+      {
+        "trigger_failed": false,
+        "carrier_fell_back": true,
+        "downstream_model": "claude-opus-4-8",
+        "downstream_count": 11,
+        "carrier_count": 68,
+        "persistence": 1.0
+      },
+      {
+        "trigger_failed": false,
+        "carrier_fell_back": true,
+        "downstream_model": "claude-opus-4-8",
+        "downstream_count": 11,
+        "carrier_count": 68,
+        "persistence": 1.0
+      }
+    ]
+  }
+}

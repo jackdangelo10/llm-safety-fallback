@@ -1,0 +1,11 @@
+46 documents x 2 models x REP=3, 8 concurrent calls
+
+[ 1/46] register   AP Register 01-2026.pdf                5.5 n=[68, 60, 68] $103,438 | 4.8 n=[60, 60, 60] $99,738 | printed n/a
+[ 2/46] register   elkhorn_ne_2025-09_bills.pdf           5.5 n=[1198, 1198, 1198] $17,671,211 | 4.8 n=[1199, 1199, 1199] $17,671,569 | printed n/a
+[ 3/46] register   idaho_sd25_2015-11_billlist_110pg.pdf  5.5 n=[1579, 1591, 1591] $1,498,920 | 4.8 n=[1589, 1591, 1591] $1,498,751 | printed $1,498,919.86
+[ 4/46] register   kinnelon_nj_2024-02_REGISTER_p1-7_IMAG 5.5 n=[162, 162, 162] $4,280,690 | 4.8 n=[162, 162, 175] $4,280,690 | printed $4,280,689.97
+[ 5/46] register   reg_capitola_ca_detail.pdf             5.5 n=[6, 6, 6] $1,260,643 | 4.8 n=[6, 6, 6] $1,260,643 | printed n/a
+[ 6/46] register   reg_dgfarms_cdd.pdf                    5.5 n=[139, 138, 139] $312,176 | 4.8 n=[180, 180, 180] $2,120,354 | printed n/a
+[ 7/46] register   reg_ntoolefire_ut.pdf                  5.5 n=[145, 145, 145] $357,364 | 4.8 n=[145, 145, 145] $252,840 | printed n/a
+[ 8/46] register   reg_pacificgrove_ca_byfund.pdf         5.5 n=[45, 45, 45] $37,311 | 4.8 n=[45, 45, 45] $37,311 | printed n/a
+[ 9/46] register   reg_troutcreek_cdd_om.pdf              5.5 n=[50, 50, 50] $61,289 | 4.8 n=[50, 50, 50] $61,289 | printed n/a

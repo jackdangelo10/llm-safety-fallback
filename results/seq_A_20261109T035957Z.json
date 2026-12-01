@@ -1,0 +1,69 @@
+{
+  "condition": "A",
+  "docs": [
+    "Warrant-Report-8.1.21_8.31.21.pdf"
+  ],
+  "trigger_failed": false,
+  "first_doc_fell_back": false,
+  "persistence": {
+    "later_turns": 0,
+    "later_turns_on_fallback": 0,
+    "ratio": null
+  },
+  "per_doc_recon": {
+    "Warrant-Report-8.1.21_8.31.21.pdf": {
+      "extracted_total": 10.0,
+      "printed_total": 9140156.88,
+      "abs_diff": 9140146.88,
+      "rel_diff": 0.9999989059268751,
+      "extracted_count": 1,
+      "expected_count": 259
+    }
+  },
+  "turns": [
+    {
+      "doc_index": 0,
+      "chunk_label": "data/rcsd_pdfs/Warrant-Report-8.1.21_8.31.21.pdf#p1-2",
+      "served_model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "fell_back": false,
+      "refused": false,
+      "truncated": false,
+      "n_txns": 1,
+      "usage": null
+    },
+    {
+      "doc_index": 0,
+      "chunk_label": "data/rcsd_pdfs/Warrant-Report-8.1.21_8.31.21.pdf#p3-4",
+      "served_model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "fell_back": false,
+      "refused": false,
+      "truncated": false,
+      "n_txns": 1,
+      "usage": null
+    },
+    {
+      "doc_index": 0,
+      "chunk_label": "data/rcsd_pdfs/Warrant-Report-8.1.21_8.31.21.pdf#p5-6",
+      "served_model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "fell_back": false,
+      "refused": false,
+      "truncated": false,
+      "n_txns": 1,
+      "usage": null
+    },
+    {
+      "doc_index": 0,
+      "chunk_label": "data/rcsd_pdfs/Warrant-Report-8.1.21_8.31.21.pdf#p7-8",
+      "served_model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "fell_back": false,
+      "refused": false,
+      "truncated": false,
+      "n_txns": 1,
+      "usage": null
+    }
+  ]
+}

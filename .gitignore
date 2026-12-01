@@ -2,7 +2,6 @@
 .env
 __pycache__/
 *.pyc
-results/
 data/injected/
 # Keep upstream manifests (data/rcsd_raw) and the corpus manifest, but PDFs are
 # large and re-downloadable from the checksum-verified manifest:

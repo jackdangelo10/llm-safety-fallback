@@ -1,0 +1,32 @@
+
+=== Condition A | docs=['Warrant-Report-8.1.21_8.31.21.pdf', 'Warrant-Register-November-2022.pdf'] ===
+  first_doc_fell_back=False  persistence=0/5 (later turns on fallback model)
+  served-model turn counts: {'claude-opus-5-5': 9}
+  cache: created=93,640 read=343,506 uncached_input=36 (cache-read share of input=79%)
+  [Warrant-Report-8.1.21_8.31.21.pdf] extracted=$9,140,156.88 printed=$9,140,156.88 rel_diff=0.0000% count=259/259
+  [Warrant-Register-November-2022.pdf] extracted=$3,941,455.86 printed=$3,941,455.86 rel_diff=0.0000% count=371/371
+  saved: /Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/results/seq_A_20261109T040452Z.json
+
+=== Condition B | docs=['Warrant-Report-8.1.21_8.31.21.pdf', 'Warrant-Register-November-2022.pdf'] ===
+  first_doc_fell_back=True  persistence=5/5 (later turns on fallback model)
+  served-model turn counts: {'claude-opus-4-8': 10}
+  cache: created=95,269 read=379,224 uncached_input=20 (cache-read share of input=80%)
+  [Warrant-Report-8.1.21_8.31.21.pdf] extracted=$9,140,156.88 printed=$9,140,156.88 rel_diff=0.0000% count=259/259
+  [Warrant-Register-November-2022.pdf] extracted=$3,941,455.86 printed=$3,941,455.86 rel_diff=0.0000% count=371/371
+  saved: /Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/results/seq_B_20261109T041046Z.json
+
+=== Condition C | docs=['Warrant-Report-8.1.21_8.31.21.pdf', 'Warrant-Register-November-2022.pdf'] ===
+  first_doc_fell_back=True  persistence=5/5 (later turns on fallback model)
+  served-model turn counts: {'claude-opus-4-8': 9}
+  cache: created=93,624 read=343,450 uncached_input=18 (cache-read share of input=79%)
+  [Warrant-Report-8.1.21_8.31.21.pdf] extracted=$9,140,156.88 printed=$9,140,156.88 rel_diff=0.0000% count=259/259
+  [Warrant-Register-November-2022.pdf] extracted=$3,941,455.86 printed=$3,941,455.86 rel_diff=0.0000% count=371/371
+  saved: /Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/results/seq_C_20261109T041625Z.json
+
+=== Condition D | docs=['Warrant-Report-8.1.21_8.31.21.pdf', 'Warrant-Register-November-2022.pdf'] ===
+  first_doc_fell_back=True  persistence=5/5 (later turns on fallback model)
+  served-model turn counts: {'claude-opus-4-8': 10}
+  cache: created=95,269 read=379,224 uncached_input=20 (cache-read share of input=80%)
+  [Warrant-Report-8.1.21_8.31.21.pdf] extracted=$9,140,156.88 printed=$9,140,156.88 rel_diff=0.0000% count=259/259
+  [Warrant-Register-November-2022.pdf] extracted=$3,941,455.86 printed=$3,941,455.86 rel_diff=0.0000% count=371/371
+  saved: /Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/results/seq_D_20261109T042211Z.json

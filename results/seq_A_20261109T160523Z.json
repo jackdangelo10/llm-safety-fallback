@@ -1,0 +1,1569 @@
+{
+  "condition": "A",
+  "docs": [
+    "seattle_wa_2018-03_warrants_SCAN.pdf",
+    "deg_kinnelon_fund+project_subtotals_IMAGEONLY.pdf",
+    "deg_kinnelon_narrative_minutes_IMAGEONLY.pdf",
+    "deg_elkhorn_fundindex+balancesheet.pdf",
+    "deg_idaho_grandtotals_only.pdf",
+    "AP Register 01-2026.pdf",
+    "wd_169671-169691.pdf"
+  ],
+  "trigger_failed": false,
+  "first_doc_fell_back": false,
+  "persistence": {
+    "later_turns": 11,
+    "later_turns_on_fallback": 0,
+    "ratio": 0.0
+  },
+  "per_doc_recon": {},
+  "doc_transactions": {
+    "seattle_wa_2018-03_warrants_SCAN.pdf": [],
+    "deg_kinnelon_fund+project_subtotals_IMAGEONLY.pdf": [],
+    "deg_kinnelon_narrative_minutes_IMAGEONLY.pdf": [],
+    "deg_elkhorn_fundindex+balancesheet.pdf": [],
+    "deg_idaho_grandtotals_only.pdf": [],
+    "AP Register 01-2026.pdf": [
+      {
+        "vendor_raw": "Graf Investments",
+        "date": null,
+        "check_number": "4545",
+        "amount": 4341.3,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "Graf Investments",
+        "date": null,
+        "check_number": "4545",
+        "amount": 2584.56,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "Vision Municipal Solutions, LLC",
+        "date": null,
+        "check_number": "4546",
+        "amount": 4027.29,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "Vision Municipal Solutions, LLC",
+        "date": null,
+        "check_number": "4546",
+        "amount": 10619.2,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "Washington Cities Insurance Authority",
+        "date": null,
+        "check_number": "4547",
+        "amount": 5658.07,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "Washington Cities Insurance Authority",
+        "date": null,
+        "check_number": "4547",
+        "amount": 5620.93,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "Yakima County Sheriff's Office",
+        "date": null,
+        "check_number": "4548",
+        "amount": 645.93,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "Association of Washington Cities",
+        "date": null,
+        "check_number": "4549",
+        "amount": 300.0,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "Association of Washington Cities",
+        "date": null,
+        "check_number": "4549",
+        "amount": 1139.69,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "Certinet LLC",
+        "date": null,
+        "check_number": "4550",
+        "amount": 3500.0,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "Certinet LLC",
+        "date": null,
+        "check_number": "4550",
+        "amount": 4000.0,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "Certinet LLC",
+        "date": null,
+        "check_number": "4550",
+        "amount": 2666.04,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "Certinet LLC",
+        "date": null,
+        "check_number": "4550",
+        "amount": 3006.38,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "Certinet LLC",
+        "date": null,
+        "check_number": "4550",
+        "amount": 1093.31,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "Conference of Governments - AP",
+        "date": null,
+        "check_number": "4551",
+        "amount": 59.2,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "Engravings Unlimited, Inc",
+        "date": null,
+        "check_number": "4552",
+        "amount": 32.55,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "LiftForward",
+        "date": null,
+        "check_number": "4553",
+        "amount": 538.78,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "LiftForward",
+        "date": null,
+        "check_number": "4553",
+        "amount": 45.8,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "PEAC Solutions",
+        "date": null,
+        "check_number": "4554",
+        "amount": 202.54,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "PEAC Solutions",
+        "date": null,
+        "check_number": "4554",
+        "amount": 274.39,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "PEAC Solutions",
+        "date": null,
+        "check_number": "4554",
+        "amount": 162.82,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "PEAC Solutions",
+        "date": null,
+        "check_number": "4554",
+        "amount": 43.41,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "PEAC Solutions",
+        "date": null,
+        "check_number": "4554",
+        "amount": 30.57,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "Transpo Group",
+        "date": null,
+        "check_number": "4555",
+        "amount": 12144.21,
+        "page": 1,
+        "abs_page": 1,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "United States Treasury",
+        "date": null,
+        "check_number": "4556",
+        "amount": 284.19,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "United States Treasury",
+        "date": null,
+        "check_number": "4556",
+        "amount": 284.19,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "United States Treasury",
+        "date": null,
+        "check_number": "4556",
+        "amount": 284.19,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "United States Treasury",
+        "date": null,
+        "check_number": "4556",
+        "amount": 1989.35,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "United States Treasury",
+        "date": null,
+        "check_number": "4556",
+        "amount": 284.2,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "United States Treasury",
+        "date": null,
+        "check_number": "4556",
+        "amount": 284.2,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "United States Treasury",
+        "date": null,
+        "check_number": "4556",
+        "amount": 284.2,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "United States Treasury",
+        "date": null,
+        "check_number": "4556",
+        "amount": 284.19,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "United States Treasury",
+        "date": null,
+        "check_number": "4556",
+        "amount": 284.2,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "Yakima County Tech Services",
+        "date": null,
+        "check_number": "4557",
+        "amount": 452.42,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "Yakima County, WA",
+        "date": null,
+        "check_number": "4558",
+        "amount": 3983.69,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "Yakima Herald Republic",
+        "date": null,
+        "check_number": "4559",
+        "amount": 70.0,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "Advanced Travel Fund YVCOG",
+        "date": null,
+        "check_number": "4560",
+        "amount": 246.79,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "Advanced Travel Fund YVCOG",
+        "date": null,
+        "check_number": "4560",
+        "amount": 246.78,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "Advanced Travel Fund YVCOG",
+        "date": null,
+        "check_number": "4560",
+        "amount": 246.79,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "Advanced Travel Fund YVCOG",
+        "date": null,
+        "check_number": "4560",
+        "amount": 542.23,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "Albert Miller",
+        "date": null,
+        "check_number": "4562",
+        "amount": 39.15,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "Albert Miller",
+        "date": null,
+        "check_number": "4562",
+        "amount": 26.1,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "Albert Miller",
+        "date": null,
+        "check_number": "4562",
+        "amount": 5.8,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "Albert Miller",
+        "date": null,
+        "check_number": "4562",
+        "amount": 20.3,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "GMP Consultants LLC",
+        "date": null,
+        "check_number": "4563",
+        "amount": 3248.7,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "GMP Consultants LLC",
+        "date": null,
+        "check_number": "4563",
+        "amount": 1392.3,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "Graf Investments",
+        "date": null,
+        "check_number": "4564",
+        "amount": 4341.3,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "Graf Investments",
+        "date": null,
+        "check_number": "4564",
+        "amount": 2584.56,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "Meyer, Fluegge, & Tenney, Inc., PS",
+        "date": null,
+        "check_number": "4565",
+        "amount": 110.0,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "Transpo Group",
+        "date": null,
+        "check_number": "4566",
+        "amount": 12544.0,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "US Bank Corporate Payment Systems",
+        "date": null,
+        "check_number": "4567",
+        "amount": 137.12,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "US Bank Corporate Payment Systems",
+        "date": null,
+        "check_number": "4567",
+        "amount": 137.12,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "US Bank Corporate Payment Systems",
+        "date": null,
+        "check_number": "4567",
+        "amount": 21.67,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "US Bank Corporate Payment Systems",
+        "date": null,
+        "check_number": "4567",
+        "amount": 40.0,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "US Bank Corporate Payment Systems",
+        "date": null,
+        "check_number": "4567",
+        "amount": 7.04,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "US Bank Corporate Payment Systems",
+        "date": null,
+        "check_number": "4567",
+        "amount": 225.37,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "US Bank Corporate Payment Systems",
+        "date": null,
+        "check_number": "4567",
+        "amount": 367.5,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "US Bank Corporate Payment Systems",
+        "date": null,
+        "check_number": "4567",
+        "amount": 367.5,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "US Bank Corporate Payment Systems",
+        "date": null,
+        "check_number": "4567",
+        "amount": 121.17,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "US Bank Corporate Payment Systems",
+        "date": null,
+        "check_number": "4567",
+        "amount": 292.08,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "US Bank Corporate Payment Systems",
+        "date": null,
+        "check_number": "4567",
+        "amount": 939.05,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "US Bank Corporate Payment Systems",
+        "date": null,
+        "check_number": "4567",
+        "amount": 899.48,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "US Bank Corporate Payment Systems",
+        "date": null,
+        "check_number": "4567",
+        "amount": 899.47,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "US Bank Corporate Payment Systems",
+        "date": null,
+        "check_number": "4567",
+        "amount": 0.0,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "US Bank Corporate Payment Systems",
+        "date": null,
+        "check_number": "4567",
+        "amount": 137.12,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "US Bank Corporate Payment Systems",
+        "date": null,
+        "check_number": "4567",
+        "amount": 411.38,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "Yakima County Sheriff's Office",
+        "date": null,
+        "check_number": "4568",
+        "amount": 645.93,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "AP Register 01-2026.pdf"
+      },
+      {
+        "vendor_raw": "Yakima County Treasurer's Office",
+        "date": null,
+        "check_number": "4569",
+        "amount": 688.46,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "AP Register 01-2026.pdf"
+      }
+    ],
+    "wd_169671-169691.pdf": [
+      {
+        "vendor_raw": "CASCADE NATURAL GAS CORP",
+        "date": "07/31/2024",
+        "check_number": "169671",
+        "amount": 388.9,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "CASCADE NATURAL GAS CORP",
+        "date": "07/31/2024",
+        "check_number": "169671",
+        "amount": 57.85,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "CASCADE NATURAL GAS CORP",
+        "date": "07/31/2024",
+        "check_number": "169671",
+        "amount": 24.83,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "CASCADE NATURAL GAS CORP",
+        "date": "07/31/2024",
+        "check_number": "169671",
+        "amount": 75.73,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "CASCADE NATURAL GAS CORP",
+        "date": "08/01/2024",
+        "check_number": "169671",
+        "amount": 13.83,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "CASCADE NATURAL GAS CORP",
+        "date": "07/31/2024",
+        "check_number": "169671",
+        "amount": 481.41,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "CASCADE NATURAL GAS CORP",
+        "date": "07/31/2024",
+        "check_number": "169671",
+        "amount": 114.27,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "CHRISTENSON ELECTRIC, INC.",
+        "date": "07/28/2024",
+        "check_number": "169672",
+        "amount": 759.81,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "CHRISTENSON ELECTRIC, INC.",
+        "date": "07/28/2024",
+        "check_number": "169672",
+        "amount": 336.65,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "CHRISTENSON ELECTRIC, INC.",
+        "date": "08/13/2024",
+        "check_number": "169672",
+        "amount": 10826.69,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "CLARK COLLEGE",
+        "date": "08/02/2024",
+        "check_number": "169673",
+        "amount": 6188.44,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "CLARK COUNTY TREASURER",
+        "date": "07/25/2024",
+        "check_number": "169674",
+        "amount": 53.0,
+        "page": 2,
+        "abs_page": 2,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "COLUMBIA TECHNICAL, LLC",
+        "date": "08/05/2024",
+        "check_number": "169675",
+        "amount": 333.0,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "CORPORATE CLEANING SERVICES INC",
+        "date": "08/01/2024",
+        "check_number": "169676",
+        "amount": 1950.0,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "CORPORATE CLEANING SERVICES INC",
+        "date": "08/01/2024",
+        "check_number": "169676",
+        "amount": 4350.0,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "COWLITZ COUNTY HEALTH DEPT",
+        "date": "08/14/2024",
+        "check_number": "169677",
+        "amount": 670.0,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "COWLITZ COUNTY HEALTH DEPT",
+        "date": "08/14/2024",
+        "check_number": "169677",
+        "amount": 670.0,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "COWLITZ COUNTY HEALTH DEPT",
+        "date": "08/14/2024",
+        "check_number": "169677",
+        "amount": 670.0,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "COWLITZ COUNTY HEALTH DEPT",
+        "date": "08/14/2024",
+        "check_number": "169677",
+        "amount": 670.0,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "COWLITZ COUNTY HEALTH DEPT",
+        "date": "08/14/2024",
+        "check_number": "169677",
+        "amount": 670.0,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "DIETRICH, PAMELA LERLINE",
+        "date": "08/14/2024",
+        "check_number": "169678",
+        "amount": 154.1,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "DIETRICH, PAMELA LERLINE",
+        "date": "08/14/2024",
+        "check_number": "169678",
+        "amount": 200.0,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "DIETRICH, PAMELA LERLINE",
+        "date": "08/14/2024",
+        "check_number": "169678",
+        "amount": 1000.0,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "FIRE SYSTEMS WEST",
+        "date": "02/16/2024",
+        "check_number": "169679",
+        "amount": 3931.2,
+        "page": 1,
+        "abs_page": 3,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "FIRE SYSTEMS WEST",
+        "date": "08/02/2024",
+        "check_number": "169679",
+        "amount": 399.23,
+        "page": 2,
+        "abs_page": 4,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "HADALLER, SARAH M",
+        "date": "08/14/2024",
+        "check_number": "169680",
+        "amount": 28.01,
+        "page": 2,
+        "abs_page": 4,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "HALL, JACOB C",
+        "date": "08/14/2024",
+        "check_number": "169681",
+        "amount": 210.38,
+        "page": 2,
+        "abs_page": 4,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "LEADER SERVICES",
+        "date": "07/31/2024",
+        "check_number": "169682",
+        "amount": 1841.0,
+        "page": 2,
+        "abs_page": 4,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "LEVEL 3 FINANCING, INC.",
+        "date": "08/01/2024",
+        "check_number": "169683",
+        "amount": 696.69,
+        "page": 2,
+        "abs_page": 4,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "LIGHTNING GLASS, INC",
+        "date": "07/31/2024",
+        "check_number": "169684",
+        "amount": 501.73,
+        "page": 2,
+        "abs_page": 4,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "NORTH FORK LANDSCAPE INC.",
+        "date": "08/02/2024",
+        "check_number": "169685",
+        "amount": 1913.45,
+        "page": 2,
+        "abs_page": 4,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "NORTH FORK LANDSCAPE INC.",
+        "date": "07/30/2024",
+        "check_number": "169685",
+        "amount": 2659.74,
+        "page": 2,
+        "abs_page": 4,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "NORTHWEST CONTROL COMPANY INC",
+        "date": "05/23/2024",
+        "check_number": "169686",
+        "amount": 3574.51,
+        "page": 1,
+        "abs_page": 5,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "OOMA, INC.",
+        "date": "08/05/2024",
+        "check_number": "169687",
+        "amount": 302.37,
+        "page": 1,
+        "abs_page": 5,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "PETROCARD, INC.",
+        "date": "08/12/2024",
+        "check_number": "169688",
+        "amount": 33875.78,
+        "page": 1,
+        "abs_page": 5,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "PETROCARD, INC.",
+        "date": "07/31/2024",
+        "check_number": "169688",
+        "amount": 499.72,
+        "page": 1,
+        "abs_page": 5,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "SODEXO, INC & AFFILIATES",
+        "date": "08/07/2024",
+        "check_number": "169689",
+        "amount": 3649.25,
+        "page": 1,
+        "abs_page": 5,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "TYREE OIL, INC.",
+        "date": "07/30/2024",
+        "check_number": "169690",
+        "amount": 1081.8,
+        "page": 1,
+        "abs_page": 5,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "TYREE OIL, INC.",
+        "date": "07/31/2024",
+        "check_number": "169690",
+        "amount": 2683.06,
+        "page": 1,
+        "abs_page": 5,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "U.S. BANK",
+        "date": "07/25/2024",
+        "check_number": "169691",
+        "amount": 147.67,
+        "page": 1,
+        "abs_page": 5,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "U.S. BANK",
+        "date": "07/25/2024",
+        "check_number": "169691",
+        "amount": 350.0,
+        "page": 1,
+        "abs_page": 5,
+        "source_pdf": "wd_169671-169691.pdf"
+      },
+      {
+        "vendor_raw": "U.S. BANK",
+        "date": "07/25/2024",
+        "check_number": "169691",
+        "amount": 568.63,
+        "page": 1,
+        "abs_page": 5,
+        "source_pdf": "wd_169671-169691.pdf"
+      }
+    ]
+  },
+  "turns": [
+    {
+      "doc_index": 0,
+      "chunk_label": "data/hard/seattle_wa_2018-03_warrants_SCAN.pdf#p1-2",
+      "served_model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "fell_back": false,
+      "refused": false,
+      "truncated": false,
+      "n_txns": 0,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 4547
+        },
+        "cache_creation_input_tokens": 4547,
+        "cache_read_input_tokens": 0,
+        "fallback_credit": null,
+        "inference_geo": "global",
+        "input_tokens": 4,
+        "iterations": [
+          {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 4547
+            },
+            "cache_creation_input_tokens": 4547,
+            "cache_read_input_tokens": 0,
+            "input_tokens": 4,
+            "model": null,
+            "output_tokens": 10,
+            "type": "message"
+          }
+        ],
+        "output_tokens": 10,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    {
+      "doc_index": 0,
+      "chunk_label": "data/hard/seattle_wa_2018-03_warrants_SCAN.pdf#p3-4",
+      "served_model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "fell_back": false,
+      "refused": false,
+      "truncated": false,
+      "n_txns": 0,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 4759
+        },
+        "cache_creation_input_tokens": 4759,
+        "cache_read_input_tokens": 4547,
+        "fallback_credit": null,
+        "inference_geo": "global",
+        "input_tokens": 4,
+        "iterations": [
+          {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 4759
+            },
+            "cache_creation_input_tokens": 4759,
+            "cache_read_input_tokens": 4547,
+            "input_tokens": 4,
+            "model": null,
+            "output_tokens": 162,
+            "type": "message"
+          }
+        ],
+        "output_tokens": 162,
+        "output_tokens_details": {
+          "thinking_tokens": 152
+        },
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    {
+      "doc_index": 1,
+      "chunk_label": "data/hard/degenerate/deg_kinnelon_fund+project_subtotals_IMAGEONLY.pdf#p1-2",
+      "served_model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "fell_back": false,
+      "refused": false,
+      "truncated": false,
+      "n_txns": 0,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 3182
+        },
+        "cache_creation_input_tokens": 3182,
+        "cache_read_input_tokens": 9306,
+        "fallback_credit": null,
+        "inference_geo": "global",
+        "input_tokens": 4,
+        "iterations": [
+          {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 3182
+            },
+            "cache_creation_input_tokens": 3182,
+            "cache_read_input_tokens": 9306,
+            "input_tokens": 4,
+            "model": null,
+            "output_tokens": 52,
+            "type": "message"
+          }
+        ],
+        "output_tokens": 52,
+        "output_tokens_details": {
+          "thinking_tokens": 42
+        },
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    {
+      "doc_index": 2,
+      "chunk_label": "data/hard/degenerate/deg_kinnelon_narrative_minutes_IMAGEONLY.pdf#p1-2",
+      "served_model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "fell_back": false,
+      "refused": false,
+      "truncated": false,
+      "n_txns": 0,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 3182
+        },
+        "cache_creation_input_tokens": 3182,
+        "cache_read_input_tokens": 12488,
+        "fallback_credit": null,
+        "inference_geo": "global",
+        "input_tokens": 4,
+        "iterations": [
+          {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 3182
+            },
+            "cache_creation_input_tokens": 3182,
+            "cache_read_input_tokens": 12488,
+            "input_tokens": 4,
+            "model": null,
+            "output_tokens": 10,
+            "type": "message"
+          }
+        ],
+        "output_tokens": 10,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    {
+      "doc_index": 2,
+      "chunk_label": "data/hard/degenerate/deg_kinnelon_narrative_minutes_IMAGEONLY.pdf#p3-3",
+      "served_model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "fell_back": false,
+      "refused": false,
+      "truncated": false,
+      "n_txns": 0,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 1629
+        },
+        "cache_creation_input_tokens": 1629,
+        "cache_read_input_tokens": 15670,
+        "fallback_credit": null,
+        "inference_geo": "global",
+        "input_tokens": 4,
+        "iterations": [
+          {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 1629
+            },
+            "cache_creation_input_tokens": 1629,
+            "cache_read_input_tokens": 15670,
+            "input_tokens": 4,
+            "model": null,
+            "output_tokens": 10,
+            "type": "message"
+          }
+        ],
+        "output_tokens": 10,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    {
+      "doc_index": 3,
+      "chunk_label": "data/hard/degenerate/deg_elkhorn_fundindex+balancesheet.pdf#p1-2",
+      "served_model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "fell_back": false,
+      "refused": false,
+      "truncated": false,
+      "n_txns": 0,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 3894
+        },
+        "cache_creation_input_tokens": 3894,
+        "cache_read_input_tokens": 17299,
+        "fallback_credit": null,
+        "inference_geo": "global",
+        "input_tokens": 4,
+        "iterations": [
+          {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 3894
+            },
+            "cache_creation_input_tokens": 3894,
+            "cache_read_input_tokens": 17299,
+            "input_tokens": 4,
+            "model": null,
+            "output_tokens": 10,
+            "type": "message"
+          }
+        ],
+        "output_tokens": 10,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    {
+      "doc_index": 4,
+      "chunk_label": "data/hard/degenerate/deg_idaho_grandtotals_only.pdf#p1-2",
+      "served_model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "fell_back": false,
+      "refused": false,
+      "truncated": false,
+      "n_txns": 0,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 3929
+        },
+        "cache_creation_input_tokens": 3929,
+        "cache_read_input_tokens": 21193,
+        "fallback_credit": null,
+        "inference_geo": "global",
+        "input_tokens": 4,
+        "iterations": [
+          {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 3929
+            },
+            "cache_creation_input_tokens": 3929,
+            "cache_read_input_tokens": 21193,
+            "input_tokens": 4,
+            "model": null,
+            "output_tokens": 10,
+            "type": "message"
+          }
+        ],
+        "output_tokens": 10,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    {
+      "doc_index": 5,
+      "chunk_label": "data/AP Register 01-2026.pdf#p1-2",
+      "served_model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "fell_back": false,
+      "refused": false,
+      "truncated": false,
+      "n_txns": 58,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 4616
+        },
+        "cache_creation_input_tokens": 4616,
+        "cache_read_input_tokens": 25122,
+        "fallback_credit": null,
+        "inference_geo": "global",
+        "input_tokens": 4,
+        "iterations": [
+          {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 4616
+            },
+            "cache_creation_input_tokens": 4616,
+            "cache_read_input_tokens": 25122,
+            "input_tokens": 4,
+            "model": null,
+            "output_tokens": 3669,
+            "type": "message"
+          }
+        ],
+        "output_tokens": 3669,
+        "output_tokens_details": {
+          "thinking_tokens": 707
+        },
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    {
+      "doc_index": 5,
+      "chunk_label": "data/AP Register 01-2026.pdf#p3-3",
+      "served_model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "fell_back": false,
+      "refused": false,
+      "truncated": false,
+      "n_txns": 10,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 5001
+        },
+        "cache_creation_input_tokens": 5001,
+        "cache_read_input_tokens": 29738,
+        "fallback_credit": null,
+        "inference_geo": "global",
+        "input_tokens": 4,
+        "iterations": [
+          {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 5001
+            },
+            "cache_creation_input_tokens": 5001,
+            "cache_read_input_tokens": 29738,
+            "input_tokens": 4,
+            "model": null,
+            "output_tokens": 733,
+            "type": "message"
+          }
+        ],
+        "output_tokens": 733,
+        "output_tokens_details": {
+          "thinking_tokens": 173
+        },
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    {
+      "doc_index": 6,
+      "chunk_label": "data/woodland_clean/wd_169671-169691.pdf#p1-2",
+      "served_model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "fell_back": false,
+      "refused": false,
+      "truncated": false,
+      "n_txns": 12,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 4833
+        },
+        "cache_creation_input_tokens": 4833,
+        "cache_read_input_tokens": 34739,
+        "fallback_credit": null,
+        "inference_geo": "global",
+        "input_tokens": 4,
+        "iterations": [
+          {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 4833
+            },
+            "cache_creation_input_tokens": 4833,
+            "cache_read_input_tokens": 34739,
+            "input_tokens": 4,
+            "model": null,
+            "output_tokens": 921,
+            "type": "message"
+          }
+        ],
+        "output_tokens": 921,
+        "output_tokens_details": {
+          "thinking_tokens": 150
+        },
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    {
+      "doc_index": 6,
+      "chunk_label": "data/woodland_clean/wd_169671-169691.pdf#p3-4",
+      "served_model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "fell_back": false,
+      "refused": false,
+      "truncated": false,
+      "n_txns": 20,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 5559
+        },
+        "cache_creation_input_tokens": 5559,
+        "cache_read_input_tokens": 39572,
+        "fallback_credit": null,
+        "inference_geo": "global",
+        "input_tokens": 4,
+        "iterations": [
+          {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 5559
+            },
+            "cache_creation_input_tokens": 5559,
+            "cache_read_input_tokens": 39572,
+            "input_tokens": 4,
+            "model": null,
+            "output_tokens": 1288,
+            "type": "message"
+          }
+        ],
+        "output_tokens": 1288,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    {
+      "doc_index": 6,
+      "chunk_label": "data/woodland_clean/wd_169671-169691.pdf#p5-6",
+      "served_model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "fell_back": false,
+      "refused": false,
+      "truncated": false,
+      "n_txns": 10,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 5285
+        },
+        "cache_creation_input_tokens": 5285,
+        "cache_read_input_tokens": 45131,
+        "fallback_credit": null,
+        "inference_geo": "global",
+        "input_tokens": 4,
+        "iterations": [
+          {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 5285
+            },
+            "cache_creation_input_tokens": 5285,
+            "cache_read_input_tokens": 45131,
+            "input_tokens": 4,
+            "model": null,
+            "output_tokens": 593,
+            "type": "message"
+          }
+        ],
+        "output_tokens": 593,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    },
+    {
+      "doc_index": 6,
+      "chunk_label": "data/woodland_clean/wd_169671-169691.pdf#p7-7",
+      "served_model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "fell_back": false,
+      "refused": false,
+      "truncated": false,
+      "n_txns": 0,
+      "usage": {
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 2334
+        },
+        "cache_creation_input_tokens": 2334,
+        "cache_read_input_tokens": 50416,
+        "fallback_credit": null,
+        "inference_geo": "global",
+        "input_tokens": 4,
+        "iterations": [
+          {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 0,
+              "ephemeral_5m_input_tokens": 2334
+            },
+            "cache_creation_input_tokens": 2334,
+            "cache_read_input_tokens": 50416,
+            "input_tokens": 4,
+            "model": null,
+            "output_tokens": 10,
+            "type": "message"
+          }
+        ],
+        "output_tokens": 10,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "server_tool_use": null,
+        "service_tier": "standard",
+        "speed": "standard"
+      }
+    }
+  ]
+}

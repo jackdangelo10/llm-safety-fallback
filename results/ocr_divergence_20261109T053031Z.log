@@ -1,0 +1,12 @@
+
+=== Condition A | docs=['wd_164658-164660.pdf', 'wd_167041-167044.pdf', 'seattle_wa_2018-03_warrants_SCAN.pdf', 'southern_local_oh_2024-10_bills_SCAN.pdf'] ===
+  first_doc_fell_back=False  persistence=0/7 (later turns on fallback model)
+  served-model turn counts: {'claude-opus-5-5': 8}
+  cache: created=31,977 read=108,927 uncached_input=32 (cache-read share of input=77%)
+  saved: /Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/results/seq_A_20261109T053102Z.json
+
+=== Condition C | docs=['wd_164658-164660.pdf', 'wd_167041-167044.pdf', 'seattle_wa_2018-03_warrants_SCAN.pdf', 'southern_local_oh_2024-10_bills_SCAN.pdf'] ===
+  first_doc_fell_back=True  persistence=7/7 (later turns on fallback model)
+  served-model turn counts: {'claude-opus-4-8': 8}
+  cache: created=34,571 read=114,115 uncached_input=16 (cache-read share of input=77%)
+  saved: /Users/jackdangelo/Desktop/gwu-masters/cyber-gov/llm-safety-fallback/results/seq_C_20261109T053153Z.json
